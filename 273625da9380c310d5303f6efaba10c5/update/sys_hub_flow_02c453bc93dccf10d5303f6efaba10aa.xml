@@ -1,0 +1,673 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=157547000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Scheduled flow that finds vehicles marked as Ready for Collection and sends notification emails to customers who have not yet been notified.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>notify_customer_vehicle_ready</internal_name>
+        <label_cache>[{"name":"3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.service_type","label":"2 - For Each➛Booking Requests Record➛Service type","reference":"","reference_display":"Service type","type":"choice","base_type":"choice","parent_table_name":"x_1974733_auto_s_1_booking_request","column_name":"service_type","choices":[{"label":"MOT","used":false,"image":"","rawLabel":"MOT","reference":false,"selected":false,"missing":false,"value":"mot","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}},{"label":"Windscreen and Body Glass replacement","used":false,"image":"","rawLabel":"Windscreen and Body Glass replacement","reference":false,"selected":false,"missing":false,"value":"windscreen_and_body_glass_replacement","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}},{"label":"Full Service","used":false,"image":"","rawLabel":"Full Service","reference":false,"selected":false,"missing":false,"value":"full_service","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}},{"label":"Diagnostics","used":false,"image":"","rawLabel":"Diagnostics","reference":false,"selected":false,"missing":false,"value":"diagnostics","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}},{"label":"Tyre Change and Repairs","used":false,"image":"","rawLabel":"Tyre Change and Repairs","reference":false,"selected":false,"missing":false,"value":"tyre_change_and_repairs","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}},{"label":"Other","used":false,"image":"","rawLabel":"Other","reference":false,"selected":false,"missing":false,"value":"other","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}},{"label":"Oil Change","used":false,"image":"","rawLabel":"Oil Change","reference":false,"selected":false,"missing":false,"value":"oil_change","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}}],"usedInstances":{"983d1859-31a6-4432-b018-a7f0bff6b65d":[null]}},{"name":"Repeat_1.run_start_date_time","label":"Trigger - Repeat ➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.vehicle_registeration","label":"2 - For Each➛Booking Requests Record➛Vehicle registeration","reference":"","reference_display":"Vehicle registeration","type":"string","base_type":"string","parent_table_name":"x_1974733_auto_s_1_booking_request","column_name":"vehicle_registeration","usedInstances":{"983d1859-31a6-4432-b018-a7f0bff6b65d":[null]}},{"name":"3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.customer","label":"2 - For Each➛Booking Requests Record➛Full Name","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1974733_auto_s_1_booking_request","column_name":"customer","usedInstances":{"983d1859-31a6-4432-b018-a7f0bff6b65d":[null]}},{"name":"3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.email","label":"2 - For Each➛Booking Requests Record➛Customer Email","reference":"","reference_display":"Customer Email","type":"string","base_type":"string","parent_table_name":"x_1974733_auto_s_1_booking_request","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"983d1859-31a6-4432-b018-a7f0bff6b65d":["ah_to"],"6d446f9e-1c8d-4dc8-b288-56b473daeba8":["condition"]}},{"name":"3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.number","label":"2 - For Each➛Booking Requests Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1974733_auto_s_1_booking_request","column_name":"number","usedInstances":{"983d1859-31a6-4432-b018-a7f0bff6b65d":[null]}},{"name":"87e94c4a-e44c-4ffb-a660-10786a3ee63e.Records","label":"1 - Look Up Records➛Booking Requests Records","reference":"x_1974733_auto_s_1_booking_request","reference_display":"Booking Requests","type":"records","base_type":"records","usedInstances":{"3b0e2df8-ac69-43c7-a22d-6365660c55e6":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"3b0e2df8-ac69-43c7-a22d-6365660c55e6.item","label":"2 - For Each➛Booking Requests Record","reference":"x_1974733_auto_s_1_booking_request","reference_display":"Booking Requests","type":"reference","base_type":"reference","usedInstances":{"983d1859-31a6-4432-b018-a7f0bff6b65d":["ah_to"],"b65e44a7-4d57-48ed-8a15-f4381321ad6f":["record"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}}]</label_cache>
+        <master_snapshot>3f7400c993540350d5303f6efaba10db</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Notify Customer Vehicle Ready</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>4c8440c993540350d5303f6efaba102f</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-14 22:53:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>02c453bc93dccf10d5303f6efaba10aa</sys_id>
+        <sys_mod_count>49</sys_mod_count>
+        <sys_name>Notify Customer Vehicle Ready</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_hub_flow_02c453bc93dccf10d5303f6efaba10aa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 18:38:55</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>2ecd24e993980750d5303f6efaba1000</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=02c453bc93dccf10d5303f6efaba10aa"/>
+    <sys_variable_value action="delete_multiple" query="document_key=02c453bc93dccf10d5303f6efaba10aa"/>
+    <sys_flow_timer_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <day_of_month>1</day_of_month>
+        <day_of_week/>
+        <name/>
+        <published_version/>
+        <run_period>1970-01-01 00:30:01</run_period>
+        <run_start/>
+        <sys_class_name>sys_flow_timer_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4c8440c993540350d5303f6efaba102f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 18:38:55</sys_updated_on>
+        <time/>
+        <timer_type>1</timer_type>
+        <trigger_definition display_value="Repeat">f63f0d94c32222002841b63b12d3aeed</trigger_definition>
+    </sys_flow_timer_trigger>
+    <sys_flow_trigger_auto_script action="delete_multiple" query="name=Trigger:4c8440c993540350d5303f6efaba102f^sys_idNOT IN92cde0e993980750d5303f6efaba1075"/>
+    <sys_flow_trigger_auto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>Trigger:4c8440c993540350d5303f6efaba102f</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek/>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period>1970-01-01 00:30:01</run_period>
+        <run_start>2026-04-16 19:08:56</run_start>
+        <run_time/>
+        <run_type>periodically</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[sn_flow_trigger.FlowTriggerAPI.fireTimerTrigger('4c8440c993540350d5303f6efaba102f');]]></script>
+        <sys_class_name>sys_flow_trigger_auto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-16 18:38:55</sys_created_on>
+        <sys_id>92cde0e993980750d5303f6efaba1075</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 18:38:55</sys_updated_on>
+        <time_zone/>
+        <trigger display_value="">4c8440c993540350d5303f6efaba102f</trigger>
+        <upgrade_safe>true</upgrade_safe>
+    </sys_flow_trigger_auto_script>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=02c453bc93dccf10d5303f6efaba10aa"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=02c453bc93dccf10d5303f6efaba10aa"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=02c453bc93dccf10d5303f6efaba10aa^sys_idNOT IN42c453bc93dccf10d5303f6efaba10ab"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>02c453bc93dccf10d5303f6efaba10aa</id>
+        <name>Notify Customer Vehicle Ready</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-14 22:53:06</sys_created_on>
+        <sys_id>42c453bc93dccf10d5303f6efaba10ab</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 22:53:06</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=42c453bc93dccf10d5303f6efaba10ab"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=02c453bc93dccf10d5303f6efaba10aa"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=02c453bc93dccf10d5303f6efaba10aa"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=02c453bc93dccf10d5303f6efaba10aa"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=02c453bc93dccf10d5303f6efaba10aa^sys_idNOT INf7375bf093100350d5303f6efaba10d4"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Notify Customer Vehicle Ready">02c453bc93dccf10d5303f6efaba10aa</flow>
+        <generation_source/>
+        <name>Repeat</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-14 23:03:52</sys_created_on>
+        <sys_id>f7375bf093100350d5303f6efaba10d4</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 02:21:33</sys_updated_on>
+        <trigger_definition display_value="Repeat">f63f0d94c32222002841b63b12d3aeed</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/3VSXUvEMBD8K5Lns6TX86tvghz4oIKKLyJlm2zvApsP0/S0iv/d7ccdolj6kpns7MyQ509BUCOJUtxjQEhiIYxLGB3QYx+Q8Q0ZjZXuIiTjHfMWnIbkYy/KFDtciCZ6+4g2ECQeaIBaBn3UGEWZS7kQO6AOH/r2WrMeKziwg3Lcbxx5BvKLM3ksc/6PpCwLWcqcWbU1pCM6UT6/LESAyNNp0P78RZlBPlcnzUpfrFSx5E/K5fkqr0+LOl/qArAuWPBP4t9+0j/Jf2bC94ROoz4E/lNLRNB3jvrDjS03OxVg4b01HzhLRWyQQyicyMOx0qblUvsJVltvFN6F0cuIJKhpnlGeOutupxx81thAR+lpLpaRrmU9DsieBxezpeZh69/u9wvXxo0BZ5K8AjqcIKVo6i5hOzSPhJaFKgshGLepQvQ7Mw6zF5uN1WUN+Tde2pqNy0ANxjOuCLI141cj/ATRDCluWIaHv8b01Ws37J1yzI6rKTRfmEtZG6T5ObUqmpAuecFu//6+Xr4Bvq3FN9oCAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>repeat</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=02c453bc93dccf10d5303f6efaba10aa^sys_idNOT IN02ec1bbc93100350d5303f6efaba10ae,c439a3b493900350d5303f6efaba1038,cfb6e77093900350d5303f6efaba10d0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment>Find Ready Vehicles Not Notified</comment>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Notify Customer Vehicle Ready">02c453bc93dccf10d5303f6efaba10aa</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-14 23:28:35</sys_created_on>
+        <sys_id>02ec1bbc93100350d5303f6efaba10ae</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 19:08:58</sys_updated_on>
+        <ui_id>87e94c4a-e44c-4ffb-a660-10786a3ee63e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX207jMBD9lSrPUZWQ0gJvuyCklbhoAfHCspaTOK2Fawfb6YWKf99x7KRRG9hWGyTQPnou9pmZcxznYeXR1DvxjrJBEODw8GgUBFEUBMNhlOAwjqNhEgfxIPZ8j+MpgUiNY0ZgOcOsMOsFCo9Hg1EUIVxogRQKUSzEE+VjJMlzQZSG4JSqnOHlvcv5bgN6NzZAQUQyoSyVhHsnD4++l2MJp2kivZPVhmtXuAzHhEHoncO7AV8v83qJSp+1XTTTelfWIWRqoAS+Rxaa8JQAhgwzRXxvinmKtZDL2iIJTq85WxsmlGvY0TPBC0Vf4NyjwMRlBKpKiPXVS+SaZc3ZGdb4Vssi0YV0oclE0IQo24+UZLhg+rRpswHXuaaC2xRbts0WrJjyK9sOr96gmg1YCgUgSG4KNchdGdntRMxvKpTnlJc9cU4mEszqFdZa0rjQBs/KI4xMYSM0xXluaJFLMaNlMmCZ9scMFv2MiTkcquiY93FigPehr7h/Dvaz0nyPJTVVXMI2kAyAKAOGIDtCJQpZtnKGElao0iExV3Yv79X31FKdMqzUunJoOXouDG7bB1cxsk0zKYmkuf4GW8yIK+7V30kxh8GacongKTUoVEM2SmNdqF8FJKeGMUuUCYlgNoyUiH9f/eRC04wm2CyRAmA2uoSxral/37BLCZb1VxI8bTagrSlOjFu2i7YNnBjDzsQIdXwlOcLhn0+N++vLtuAvIktG75LscM0nJaRGtpcNlW3LZG+e7wCh4vm1YWYvXr6FytE8o4Slbd+cc+PY+OYc/J/fnE9JcgCUIjs9yhnl5QMCgH4U+4P3r9jjDZ6V9Gp8YYwNq2RbA7inRe9lbyXsAKdSwi2c3buzeFogVvd9SZnNu74yOgFEnQkgOuhGAKu6zLqRLT2v3oxmmlX8i4nHm/FAwUZC+NomsL3ODPc98+B1W8DRXgpuks16zt7gXMePyzcU6X/kFTCBVHcesvpFc5qOiV6fXkWlQs8xe2rzO8ahalD2Gdb9Q3XwrmyH4VqioBT4Z1MwvOZLNYTn0fYdEvrWvN8VsgOWqh2XeAH/hxWYVoTuGgGlk3E5m+Y98qO2OpIPOnwwftovaTWsVg1WM/sS/3fdCeHxD37T5AblEAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=02ec1bbc93100350d5303f6efaba10ae"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Notify Customer Vehicle Ready">02c453bc93dccf10d5303f6efaba10aa</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>6d446f9e-1c8d-4dc8-b288-56b473daeba8</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 00:22:15</sys_created_on>
+        <sys_id>c439a3b493900350d5303f6efaba1038</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 19:08:58</sys_updated_on>
+        <ui_id>b65e44a7-4d57-48ed-8a15-f4381321ad6f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K5Wf2yofbWj7tlEhTWIgwdQXYNaNfQPWnDjYDtBV/e+zE6dUgBhovKDl7X7Z55zck1xsiOBkQSbIo3geZyyN0zSJomQ2ifMszeOEp4AYkyGpoETXqZEpzV18B7Lxic0mzSNMeDEbAcvmo0nKDkaQJHyUpdk0yyI2nWI2FhbL7dbNcWFqCetVGHcZdiMk11iRxcXVkNSg3U0WNVlsnpTeClVCjtK1nvVYn2K369rHXLGmxMpS0SePw+QyVAbflq7ihjycOBoSfLBYcXRACpAGh6SEioNVek0WVjcuoRH4aSXXu44bUdmOaAkPRvx2N08i31egY8aCCLuQBoG6dLEEC+fuZGYbvdNLCYam04RjAY20h/u5ruG0tkJV3YiFXPbTSjZlddIpQnYH7L2PxjgQWHueHnlHqzi/UfdnPcgjUbWSBIpSMZC7CKzVIm+sh7MhKLHVuIS6FtU1rbW6E+2wg1KOr6ULxoVU9+5OI66rMTCPe+xUhfGRyy/b9Aq08CS+u2Pc8HZIzNocSjDmkYrTkN42HklHLFCgrQqtBLTdBD/MtKjtF3fVHQbg22EwQz59bcPY/HGh9s58NMQDjecHk4M0pdBYRQ2Naa7UL89d422Dxj53wdeuYXDWNZh3u+INmHtX/Gh34WUOwRjPcsf7s4OTrhBsMf0wW8w+ky0CjU/vi7+5IUpe/d7ubVJrALPnBGPBNuayiaKU+/e/poXS1CktseXys1JWFIKBD6hxkLpevzHPPfKPp73PT29g3fvpSKDk5gUZejNh6WhYpJ0sTwwVioNVKO7+NR/mqjiL2ucTeeu/+eVc/QHF4f33gQkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c439a3b493900350d5303f6efaba1038"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Notify Customer Vehicle Ready">02c453bc93dccf10d5303f6efaba10aa</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>6d446f9e-1c8d-4dc8-b288-56b473daeba8</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 00:11:31</sys_created_on>
+        <sys_id>cfb6e77093900350d5303f6efaba10d0</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 19:08:58</sys_updated_on>
+        <ui_id>983d1859-31a6-4432-b018-a7f0bff6b65d</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cfb6e77093900350d5303f6efaba10d0"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=02c453bc93dccf10d5303f6efaba10aa"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=02c453bc93dccf10d5303f6efaba10aa^sys_idNOT INa2708bc9931c4350d5303f6efaba1075,c4a5e7bc93500350d5303f6efaba1023"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">aa704bc9931c4350d5303f6efaba10a0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Notify Customer Vehicle Ready">02c453bc93dccf10d5303f6efaba10aa</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>3b0e2df8-ac69-43c7-a22d-6365660c55e6</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 16:02:51</sys_created_on>
+        <sys_id>a2708bc9931c4350d5303f6efaba1075</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 18:38:53</sys_updated_on>
+        <ui_id>6d446f9e-1c8d-4dc8-b288-56b473daeba8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXW/aMBT9K8jPEIWEZIW3qmu1SmuZBqo0TVV049yANSfObAfKEP991/mgaDBtmvq4t/j4fpxz74n3TNW2qq1ZqmtjxKpks6/PQyZKh9H3npVQIJsxrspMWKFKNmQbkLXD9vsw9THI8qsR8Hg6moT83QiCIBvFYRzFsc+jCGNPWCw8LEDIw+F+8Thf3j58Wn6hOpkwlYTd0xuV42shM42dhAo0Mbeo2Wz/y5XdVZhISFFS14XVolxRusjoNIUoj8Z+xMMgDgPfD64m4zQO03GQhYCTmOL6xJuTiVwYkmtCkOnLK505LoE/ZPhiscyQ+uUgDQ5ZAWUGVukdm1ldE6ARsnkpd8eItSgtVWMu9sWIH+gq+b6LzJGEcWxvj8ekG24L87USHOdVw61BLKSyy+FK1kX52Epwa8Ecamn7tRBSG6qHlSPtaHSc8sVabT/3De9E2QjsLqXiII8nsDSGtLZo3DZQYkGFkgKqioaTVFptRJNMXApvJeng5VJtqanzpAfcEfdoRuDdEf6+gZ9AC6figcpQMm3QJIZrUfXamubs0Ewl+V47Pq2+TknSDoMC2rRrarPBjvRheO79pAFef4Cb2lhVoB58ADO4dZY8d/XFmLewau5DPp7y8WWrQnjJqoOPDXJu2F7Zb1w7/oNrO+SvbBtF/1176lpHMwUjeNK8ulTOvQH/bNtnZ8+2hWk9lCEXhpgsHXbfv+zuYkdbF/wU2ir9zWl4xQ4/AZRMYSEjBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7bbd23fc93900350d5303f6efaba1039</block>
+        <comment>For Each Ready Vehicle</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Notify Customer Vehicle Ready">02c453bc93dccf10d5303f6efaba10aa</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 00:06:41</sys_created_on>
+        <sys_id>c4a5e7bc93500350d5303f6efaba1023</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 18:38:53</sys_updated_on>
+        <ui_id>3b0e2df8-ac69-43c7-a22d-6365660c55e6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51Sy27jMAz8F50Twy+4SW4FFgV62BZoi14WhUFLdCKsLKmSnNQ1/O9LxU5a9Lgnm0NyOCNyZKYPtg/+xdx6L/ea7f68rZjUEaP/kWnokO2YDNh5tmJHUH2Mx3Fzg9uSl7DGsuTrsm2bNVRVus7Sm00FBWJVYPKE3Djhp4lahfRWwfD6/wz8IJVwuIi04EhbQMd2449UGCzWChpUNGhhoH4pKMy2ot1m6ZYXeVXkaZpvyqypiibLRQEoKqq7dN4vpn+8QWSn0F156RNV5OmK4UdALZAGtaA8rlgHWkAwbmC74HoCHIJ41Gq4VhykDkTHYu2Hl5/EnaVpLGyRHHGck9ewXh5yhvnBSI6PNkijZyRAo5YeblTf6YdZflwBttCrcFkBIb0nPrRRc1SxSGqfD+b0dBl4J/XZ35JUhoO6RhCCk00f0Mc1oMKOiOoOrJV6X1tnjvLcTFq6ZK8oSFplTjQ0nlsCPApP6IkguSP81xl+BSeji99EQ83T2X393se5s49FcT2bpgLPnbThluiOuIib3uK9zkx+PgyBXHoa+BKx+8uVx8RAS5b8O3Qy7m+U+oVN/wCegMafLwMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=02c453bc93dccf10d5303f6efaba10aa^sys_idNOT IN20f8ab7493900350d5303f6efaba1082,64f8ab7493900350d5303f6efaba1082,a8f8ab7493900350d5303f6efaba1082,e0f8ab7493900350d5303f6efaba1081"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>02c453bc93dccf10d5303f6efaba10aa</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.customer}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 00:21:11</sys_created_on>
+        <sys_id>20f8ab7493900350d5303f6efaba1082</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 00:21:11</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>1a7f6320-af5e-4a76-b0c0-b72a21c83c23</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>02c453bc93dccf10d5303f6efaba10aa</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.service_type}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 00:21:11</sys_created_on>
+        <sys_id>64f8ab7493900350d5303f6efaba1082</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 00:21:11</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>aa24e849-4694-4373-9c29-dd85ca412039</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>02c453bc93dccf10d5303f6efaba10aa</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 00:21:11</sys_created_on>
+        <sys_id>a8f8ab7493900350d5303f6efaba1082</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 00:21:11</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>9ad2a88f-e5d5-44e5-bf80-758dc2b4e889</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>02c453bc93dccf10d5303f6efaba10aa</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.vehicle_registeration}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 00:21:11</sys_created_on>
+        <sys_id>e0f8ab7493900350d5303f6efaba1081</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 00:21:11</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f0e6e233-4211-4086-b2b6-cbfb795d5ae3</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=02c453bc93dccf10d5303f6efaba10aa"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_02c453bc93dccf10d5303f6efaba10aa"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_02c453bc93dccf10d5303f6efaba10aa"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Scheduled flow that finds vehicles marked as Ready for Collection and sends notification emails to customers who have not yet been notified.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>notify_customer_vehicle_ready</internal_name>
+        <label_cache>[{"name":"3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.service_type","label":"2 - For Each➛Booking Requests Record➛Service type","reference":"","reference_display":"Service type","type":"choice","base_type":"choice","parent_table_name":"x_1974733_auto_s_1_booking_request","column_name":"service_type","choices":[{"label":"MOT","used":false,"image":"","rawLabel":"MOT","reference":false,"selected":false,"missing":false,"value":"mot","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}},{"label":"Windscreen and Body Glass replacement","used":false,"image":"","rawLabel":"Windscreen and Body Glass replacement","reference":false,"selected":false,"missing":false,"value":"windscreen_and_body_glass_replacement","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}},{"label":"Full Service","used":false,"image":"","rawLabel":"Full Service","reference":false,"selected":false,"missing":false,"value":"full_service","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}},{"label":"Diagnostics","used":false,"image":"","rawLabel":"Diagnostics","reference":false,"selected":false,"missing":false,"value":"diagnostics","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}},{"label":"Tyre Change and Repairs","used":false,"image":"","rawLabel":"Tyre Change and Repairs","reference":false,"selected":false,"missing":false,"value":"tyre_change_and_repairs","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}},{"label":"Other","used":false,"image":"","rawLabel":"Other","reference":false,"selected":false,"missing":false,"value":"other","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}},{"label":"Oil Change","used":false,"image":"","rawLabel":"Oil Change","reference":false,"selected":false,"missing":false,"value":"oil_change","parameters":{"name":"x_1974733_auto_s_1_booking_request","dependent_values":[""]}}],"usedInstances":{"983d1859-31a6-4432-b018-a7f0bff6b65d":[null]}},{"name":"Repeat_1.run_start_date_time","label":"Trigger - Repeat ➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.vehicle_registeration","label":"2 - For Each➛Booking Requests Record➛Vehicle registeration","reference":"","reference_display":"Vehicle registeration","type":"string","base_type":"string","parent_table_name":"x_1974733_auto_s_1_booking_request","column_name":"vehicle_registeration","usedInstances":{"983d1859-31a6-4432-b018-a7f0bff6b65d":[null]}},{"name":"3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.customer","label":"2 - For Each➛Booking Requests Record➛Full Name","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1974733_auto_s_1_booking_request","column_name":"customer","usedInstances":{"983d1859-31a6-4432-b018-a7f0bff6b65d":[null]}},{"name":"3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.email","label":"2 - For Each➛Booking Requests Record➛Customer Email","reference":"","reference_display":"Customer Email","type":"string","base_type":"string","parent_table_name":"x_1974733_auto_s_1_booking_request","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"983d1859-31a6-4432-b018-a7f0bff6b65d":["ah_to"],"6d446f9e-1c8d-4dc8-b288-56b473daeba8":["condition"]}},{"name":"3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.number","label":"2 - For Each➛Booking Requests Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1974733_auto_s_1_booking_request","column_name":"number","usedInstances":{"983d1859-31a6-4432-b018-a7f0bff6b65d":[null]}},{"name":"87e94c4a-e44c-4ffb-a660-10786a3ee63e.Records","label":"1 - Look Up Records➛Booking Requests Records","reference":"x_1974733_auto_s_1_booking_request","reference_display":"Booking Requests","type":"records","base_type":"records","usedInstances":{"3b0e2df8-ac69-43c7-a22d-6365660c55e6":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"3b0e2df8-ac69-43c7-a22d-6365660c55e6.item","label":"2 - For Each➛Booking Requests Record","reference":"x_1974733_auto_s_1_booking_request","reference_display":"Booking Requests","type":"reference","base_type":"reference","usedInstances":{"983d1859-31a6-4432-b018-a7f0bff6b65d":["ah_to"],"b65e44a7-4d57-48ed-8a15-f4381321ad6f":["record"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}}]</label_cache>
+        <master>true</master>
+        <name>Notify Customer Vehicle Ready</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Notify Customer Vehicle Ready">02c453bc93dccf10d5303f6efaba10aa</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3f7400c993540350d5303f6efaba10db</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 18:38:55</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=3f7400c993540350d5303f6efaba10db"/>
+    <sys_variable_value action="delete_multiple" query="document_key=3f7400c993540350d5303f6efaba10db"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=3f7400c993540350d5303f6efaba10db"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=3f7400c993540350d5303f6efaba10db^sys_idNOT IN737400c993540350d5303f6efaba10dd"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>3f7400c993540350d5303f6efaba10db</id>
+        <name>Notify Customer Vehicle Ready</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:33</sys_created_on>
+        <sys_id>737400c993540350d5303f6efaba10dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 02:21:33</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=737400c993540350d5303f6efaba10dd"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=3f7400c993540350d5303f6efaba10db"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=3f7400c993540350d5303f6efaba10db"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3f7400c993540350d5303f6efaba10db"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=3f7400c993540350d5303f6efaba10db^sys_idNOT INb37400c993540350d5303f6efaba10ff"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Notify Customer Vehicle Ready">3f7400c993540350d5303f6efaba10db</flow>
+        <generation_source/>
+        <name>Repeat</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:34</sys_created_on>
+        <sys_id>b37400c993540350d5303f6efaba10ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 02:21:34</sys_updated_on>
+        <trigger_definition display_value="Repeat">f63f0d94c32222002841b63b12d3aeed</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/3VSXUvEMBD8K5Lns6TX86tvghz4oIKKLyJlm2zvApsP0/S0iv/d7ccdolj6kpns7MyQ509BUCOJUtxjQEhiIYxLGB3QYx+Q8Q0ZjZXuIiTjHfMWnIbkYy/KFDtciCZ6+4g2ECQeaIBaBn3UGEWZS7kQO6AOH/r2WrMeKziwg3Lcbxx5BvKLM3ksc/6PpCwLWcqcWbU1pCM6UT6/LESAyNNp0P78RZlBPlcnzUpfrFSx5E/K5fkqr0+LOl/qArAuWPBP4t9+0j/Jf2bC94ROoz4E/lNLRNB3jvrDjS03OxVg4b01HzhLRWyQQyicyMOx0qblUvsJVltvFN6F0cuIJKhpnlGeOutupxx81thAR+lpLpaRrmU9DsieBxezpeZh69/u9wvXxo0BZ5K8AjqcIKVo6i5hOzSPhJaFKgshGLepQvQ7Mw6zF5uN1WUN+Tde2pqNy0ANxjOuCLI141cj/ATRDCluWIaHv8b01Ws37J1yzI6rKTRfmEtZG6T5ObUqmpAuecFu//6+Xr4Bvq3FN9oCAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>repeat</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=3f7400c993540350d5303f6efaba10db^sys_idNOT INbb7400c993540350d5303f6efaba10fb,f77400c993540350d5303f6efaba10f7,f77400c993540350d5303f6efaba10fd"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Notify Customer Vehicle Ready">3f7400c993540350d5303f6efaba10db</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>6d446f9e-1c8d-4dc8-b288-56b473daeba8</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:34</sys_created_on>
+        <sys_id>bb7400c993540350d5303f6efaba10fb</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 18:38:55</sys_updated_on>
+        <ui_id>983d1859-31a6-4432-b018-a7f0bff6b65d</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bb7400c993540350d5303f6efaba10fb"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment>Find Ready Vehicles Not Notified</comment>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Notify Customer Vehicle Ready">3f7400c993540350d5303f6efaba10db</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:34</sys_created_on>
+        <sys_id>f77400c993540350d5303f6efaba10f7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 02:21:34</sys_updated_on>
+        <ui_id>87e94c4a-e44c-4ffb-a660-10786a3ee63e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX207jMBD9lSrPUZWQ0gJvuyCklbhoAfHCspaTOK2Fawfb6YWKf99x7KRRG9hWGyTQPnou9pmZcxznYeXR1DvxjrJBEODw8GgUBFEUBMNhlOAwjqNhEgfxIPZ8j+MpgUiNY0ZgOcOsMOsFCo9Hg1EUIVxogRQKUSzEE+VjJMlzQZSG4JSqnOHlvcv5bgN6NzZAQUQyoSyVhHsnD4++l2MJp2kivZPVhmtXuAzHhEHoncO7AV8v83qJSp+1XTTTelfWIWRqoAS+Rxaa8JQAhgwzRXxvinmKtZDL2iIJTq85WxsmlGvY0TPBC0Vf4NyjwMRlBKpKiPXVS+SaZc3ZGdb4Vssi0YV0oclE0IQo24+UZLhg+rRpswHXuaaC2xRbts0WrJjyK9sOr96gmg1YCgUgSG4KNchdGdntRMxvKpTnlJc9cU4mEszqFdZa0rjQBs/KI4xMYSM0xXluaJFLMaNlMmCZ9scMFv2MiTkcquiY93FigPehr7h/Dvaz0nyPJTVVXMI2kAyAKAOGIDtCJQpZtnKGElao0iExV3Yv79X31FKdMqzUunJoOXouDG7bB1cxsk0zKYmkuf4GW8yIK+7V30kxh8GacongKTUoVEM2SmNdqF8FJKeGMUuUCYlgNoyUiH9f/eRC04wm2CyRAmA2uoSxral/37BLCZb1VxI8bTagrSlOjFu2i7YNnBjDzsQIdXwlOcLhn0+N++vLtuAvIktG75LscM0nJaRGtpcNlW3LZG+e7wCh4vm1YWYvXr6FytE8o4Slbd+cc+PY+OYc/J/fnE9JcgCUIjs9yhnl5QMCgH4U+4P3r9jjDZ6V9Gp8YYwNq2RbA7inRe9lbyXsAKdSwi2c3buzeFogVvd9SZnNu74yOgFEnQkgOuhGAKu6zLqRLT2v3oxmmlX8i4nHm/FAwUZC+NomsL3ODPc98+B1W8DRXgpuks16zt7gXMePyzcU6X/kFTCBVHcesvpFc5qOiV6fXkWlQs8xe2rzO8ahalD2Gdb9Q3XwrmyH4VqioBT4Z1MwvOZLNYTn0fYdEvrWvN8VsgOWqh2XeAH/hxWYVoTuGgGlk3E5m+Y98qO2OpIPOnwwftovaTWsVg1WM/sS/3fdCeHxD37T5AblEAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f77400c993540350d5303f6efaba10f7"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Notify Customer Vehicle Ready">3f7400c993540350d5303f6efaba10db</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>6d446f9e-1c8d-4dc8-b288-56b473daeba8</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:34</sys_created_on>
+        <sys_id>f77400c993540350d5303f6efaba10fd</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 18:38:55</sys_updated_on>
+        <ui_id>b65e44a7-4d57-48ed-8a15-f4381321ad6f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K5Wf2yofbWj7tlEhTWIgwdQXYNaNfQPWnDjYDtBV/e+zE6dUgBhovKDl7X7Z55zck1xsiOBkQSbIo3geZyyN0zSJomQ2ifMszeOEp4AYkyGpoETXqZEpzV18B7Lxic0mzSNMeDEbAcvmo0nKDkaQJHyUpdk0yyI2nWI2FhbL7dbNcWFqCetVGHcZdiMk11iRxcXVkNSg3U0WNVlsnpTeClVCjtK1nvVYn2K369rHXLGmxMpS0SePw+QyVAbflq7ihjycOBoSfLBYcXRACpAGh6SEioNVek0WVjcuoRH4aSXXu44bUdmOaAkPRvx2N08i31egY8aCCLuQBoG6dLEEC+fuZGYbvdNLCYam04RjAY20h/u5ruG0tkJV3YiFXPbTSjZlddIpQnYH7L2PxjgQWHueHnlHqzi/UfdnPcgjUbWSBIpSMZC7CKzVIm+sh7MhKLHVuIS6FtU1rbW6E+2wg1KOr6ULxoVU9+5OI66rMTCPe+xUhfGRyy/b9Aq08CS+u2Pc8HZIzNocSjDmkYrTkN42HklHLFCgrQqtBLTdBD/MtKjtF3fVHQbg22EwQz59bcPY/HGh9s58NMQDjecHk4M0pdBYRQ2Naa7UL89d422Dxj53wdeuYXDWNZh3u+INmHtX/Gh34WUOwRjPcsf7s4OTrhBsMf0wW8w+ky0CjU/vi7+5IUpe/d7ubVJrALPnBGPBNuayiaKU+/e/poXS1CktseXys1JWFIKBD6hxkLpevzHPPfKPp73PT29g3fvpSKDk5gUZejNh6WhYpJ0sTwwVioNVKO7+NR/mqjiL2ucTeeu/+eVc/QHF4f33gQkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f77400c993540350d5303f6efaba10fd"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=3f7400c993540350d5303f6efaba10db"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=3f7400c993540350d5303f6efaba10db^sys_idNOT IN42cde0e993980750d5303f6efaba1009,ff7400c993540350d5303f6efaba10f4"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">aa704bc9931c4350d5303f6efaba10a0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Notify Customer Vehicle Ready">3f7400c993540350d5303f6efaba10db</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>3b0e2df8-ac69-43c7-a22d-6365660c55e6</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-16 18:38:54</sys_created_on>
+        <sys_id>42cde0e993980750d5303f6efaba1009</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 18:38:55</sys_updated_on>
+        <ui_id>6d446f9e-1c8d-4dc8-b288-56b473daeba8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0HPjvFH7LV5K2nLCmszllAYo5hrWU7EZMuT5KReyH/flT+SsAS2sj7uzTq69+qc4yN7R2RtqtropbzRmq9KMv324hBeWgyfd6SEgpEpobLMuOGyJA7ZgKgtttuFqceCLL8aA42vx5OQfhhDEGTjOIyjOPZoFLHY5YYVLiuAi/3+YfE0X949fl5+xTkZ15WA5vmdxtE1F5livYQKFDI3TJHp7rctnuFp1xDlke9FNAziMPC84Grip3GY+kEWApvEOFBAygSWzk60X7DDNJWFtFG8XPXrT33rYgClyiyVwHMIezWszBiSyEFo5pACygyMVA2ZGlUjoBhk81I0h4o1Lw1OI7b2VfOfzE7yPFuZM9RFWbd7WCa9tx2c34IBpFJTU6u+lK4lp0x3jmQsh1qY2SnWFcyrVmXbYiAVQ7cUdVE+dWaQw4DhVSJSayTBKqvUcu+F5Iu13H4ZWN7zsnWl3xSSgjiswKB3aW0snx1hghU4KCmgqtDRpFJyw9tm5FK4K4ELNxdyi4faHLtALXEXjQX3HvHbFn4Gxa2KRxyDzZgFnWiqeDVoaw8ne4foRs8EaH3UiOYmP2rLsFPca0s6e2xLO+gGD96wXsbeOb9BSQscr9Gs1kYWTI0+gh7d2WCf342LNW8LfO5B7l9T/3LgIbwU+FGX4/PYDxrekn3/D9nvkb8KfxT9z/4/Z9/STEFzmrTfexxnPz/vGP4XG/Lu0IPZlGvktrTYw/CXsRsNJorTU2gr1Xer6ojtfwGaDdX6rwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7bbd23fc93900350d5303f6efaba1039</block>
+        <comment>For Each Ready Vehicle</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Notify Customer Vehicle Ready">3f7400c993540350d5303f6efaba10db</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:34</sys_created_on>
+        <sys_id>ff7400c993540350d5303f6efaba10f4</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 18:38:55</sys_updated_on>
+        <ui_id>3b0e2df8-ac69-43c7-a22d-6365660c55e6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TXW+jMBD8L34miC/RJG9Vq0qV7q5SWvXlVEWLvSTWGZuzTVIO8d9vHQit+tgn2PHu7MxgBmY633bevZhb5+RBs+3vt4hJHTB6H5iGBtmWSY+NYxE7gepCPQzrG9wUvIAVFgVfFXVdraAsk1Wa3KxLyBHLHOMdcmOFG0caFdK1CvrX7zPwo1TC4iyyBUvaPFq2Hb4cSUEL0o2oN2my4XlW5lmSZOsircq8SjORA4qSCBVUqKj1cXb3xazv21DaScIM/JhndgtKjyAiSyKG7x61QFpfg3IYsQa0AG9sz7bedgRYBPGkVb90HKX2RMdC77uT/2hjmiShsUYyxHE6XMr9nOME1/fg4Zmoue/s3MqPRnJ0UxQCa+iUv/uMTQ1PrZdGTyMeKnWdNqpr9K8pCbYQXD8bIZ0jEdgGo0H67KN+Pprz7qryQepLKPOhMhzUUoH3VladD3oGhgobIto30LZSH/atNSd5GSYtTXxQVMS1MmdaGq5oDDwIjylXiB8Iv7/Ar2BlcPGTaGh4jJjr3Z0C5z68UIj7v11QMjmbPeynGMIIt7L1t7TghLPc8S3c+ol7yZRLRxJeAvZ4/VfCQU83SPLP0NnYP0H8Bzb+B6DyXg91AwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=3f7400c993540350d5303f6efaba10db^sys_idNOT IN3b7400c993540350d5303f6efaba10ff,777400c993540350d5303f6efaba10ff,bf7400c993540350d5303f6efaba10ff,fb7400c993540350d5303f6efaba10ff"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>3f7400c993540350d5303f6efaba10db</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.customer}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:34</sys_created_on>
+        <sys_id>3b7400c993540350d5303f6efaba10ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 02:21:34</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>1a7f6320-af5e-4a76-b0c0-b72a21c83c23</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>3f7400c993540350d5303f6efaba10db</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.vehicle_registeration}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:34</sys_created_on>
+        <sys_id>777400c993540350d5303f6efaba10ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 02:21:34</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f0e6e233-4211-4086-b2b6-cbfb795d5ae3</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>3f7400c993540350d5303f6efaba10db</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:34</sys_created_on>
+        <sys_id>bf7400c993540350d5303f6efaba10ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 02:21:34</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>9ad2a88f-e5d5-44e5-bf80-758dc2b4e889</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>3f7400c993540350d5303f6efaba10db</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{3b0e2df8-ac69-43c7-a22d-6365660c55e6.item.service_type}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:34</sys_created_on>
+        <sys_id>fb7400c993540350d5303f6efaba10ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 02:21:34</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>aa24e849-4694-4373-9c29-dd85ca412039</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=3f7400c993540350d5303f6efaba10db"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_3f7400c993540350d5303f6efaba10db"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_3f7400c993540350d5303f6efaba10db"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>02c453bc93dccf10d5303f6efaba10aa</sys_id>
+        <latest_snapshot>3f7400c993540350d5303f6efaba10db</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch6-01-16-2026_02-02-2026_1554.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=02c453bc93dccf10d5303f6efaba10aa^sys_idNOT IN808440c993540350d5303f6efaba1036"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"808440c993540350d5303f6efaba1036","name":"plan","plan_signature":null}}</plan>
+        <plan_id>02c453bc93dccf10d5303f6efaba10aa</plan_id>
+        <snapshot>12a4b46993d80750d5303f6efaba105c</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-15 02:21:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>808440c993540350d5303f6efaba1036</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-15 02:21:34</sys_updated_on>
+        <trigger display_value="">4c8440c993540350d5303f6efaba102f</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=02c453bc93dccf10d5303f6efaba10aa"/>
+</record_update>

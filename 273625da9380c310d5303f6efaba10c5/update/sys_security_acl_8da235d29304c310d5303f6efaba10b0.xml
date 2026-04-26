@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Allows users with the standard user role to &#13;
+read and view all booking request records.</description>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_1974733_auto_s_1_booking_request</name>
+        <operation display_value="read">read</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-06 21:19:30</sys_created_on>
+        <sys_id>8da235d29304c310d5303f6efaba10b0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_1974733_auto_s_1_booking_request</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_security_acl_8da235d29304c310d5303f6efaba10b0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-10 19:36:14</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Ensure the customer email field contains @ while filling the customer email field which should be mandatory field. </description>
+        <field>email</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Capture correct Customer Email format</name>
+        <order/>
+        <script><![CDATA[function onSubmit() {
+    // Replace 'customer_email' with your actual field name
+    var emailField = 'email';
+    var emailValue = g_form.getValue(emailField);
+
+    // Check if it's empty OR missing the @ symbol
+    if (!emailValue || emailValue.indexOf('@') === -1) {
+
+        // Block the submission
+        g_form.addErrorMessage('Form cannot be submitted: The Customer Email must contain an "@" sign.');
+        g_form.showFieldMsg(emailField, 'Please include an "@" in the email address.', 'error');
+
+        // Focus the user's attention on the field
+        g_form.getControl(emailField).focus();
+
+        return false; // This is what stops the "Save" or "Submit" action
+    }
+
+    return true; // Allows the form to save
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-20 18:41:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>eab359ba931c8f50d5303f6efaba1076</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Capture correct Customer Email format</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_script_client_eab359ba931c8f50d5303f6efaba1076</sys_update_name>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-20 19:16:41</sys_updated_on>
+        <table>x_1974733_auto_s_1_booking_request</table>
+        <type>onSubmit</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</application>
+        <file_path/>
+        <instance_id>4e8772cb93d82e10d9f6ddd548373c91</instance_id>
+        <instance_name>dev303711</instance_name>
+        <name>sys_script_client_eab359ba931c8f50d5303f6efaba1076</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description&gt;Ensure the customer email field contains @ while filling the customer email field which should be mandatory field. &lt;/description&gt;&lt;field&gt;email&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Capture correct Customer Email format&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onSubmit() {
+    // Replace 'customer_email' with your actual field name
+    var emailField = 'email';
+    var emailValue = g_form.getValue(emailField);
+
+    // Check if it's empty OR missing the @ symbol
+    if (!emailValue || emailValue.indexOf('@') === -1) {
+
+        // Block the submission
+        g_form.addErrorMessage('Form cannot be submitted: The Customer Email must contain an "@" sign.');
+        g_form.showFieldMsg(emailField, 'Please include an "@" in the email address.', 'error');
+
+        // Focus the user's attention on the field
+        g_form.getControl(emailField).focus();
+
+        return false; // This is what stops the "Save" or "Submit" action
+    }
+
+    return true; // Allows the form to save
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;HabeebSolalu&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-04-20 18:41:43&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;eab359ba931c8f50d5303f6efaba1076&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;Capture correct Customer Email format&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1"&gt;273625da9380c310d5303f6efaba10c5&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Auto ServiceHub 2.1"&gt;273625da9380c310d5303f6efaba10c5&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_eab359ba931c8f50d5303f6efaba1076&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;HabeebSolalu&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-20 19:16:41&lt;/sys_updated_on&gt;&lt;table&gt;x_1974733_auto_s_1_booking_request&lt;/table&gt;&lt;type&gt;onSubmit&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1571516</payload_hash>
+        <record_name>Capture correct Customer Email format</record_name>
+        <reverted_from/>
+        <source>a33625da9380c310d5303f6efaba10cc</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-20 19:16:42</sys_created_on>
+        <sys_id>eeccdd7e935c8f50d5303f6efaba1017</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19dac52d21c0000001</sys_recorded_at>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-20 19:16:42</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>aeccdd7e225c8f5020141c449dd68616</update_guid>
+        <update_guid_history>aeccdd7e225c8f5020141c449dd68616:-1571516,05cb19faa15c8f50f995fe5029c843cc:-699492988,847755b26c5c8f5038337a339a4d392b:-1095590396,6e179572a35c8f5025c45932065c188c:622633771,1ec4193e6b1c8f5053ddc1aaead3bbc4:733850811</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-22 10:15:10</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>0333ec6b753643e0a1e5ea3f93501464</sys_id>
+        <sys_metadata>eab359ba931c8f50d5303f6efaba1076</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Capture correct Customer Email format</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_parent display_value="Booking Requests">7b92f1d29304c310d5303f6efaba1039</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_scope_delete display_value="">271371ac8e0c4db4856dfd895c2f7604</sys_scope_delete>
+        <sys_update_name>sys_script_client_eab359ba931c8f50d5303f6efaba1076</sys_update_name>
+        <sys_update_version display_value="sys_script_client_eab359ba931c8f50d5303f6efaba1076">eeccdd7e935c8f50d5303f6efaba1017</sys_update_version>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-22 10:15:10</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

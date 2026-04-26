@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Customer Information" section_id="50a2f1d29304c310d5303f6efaba10d1" sys_domain="global" table="x_1974733_auto_s_1_booking_request" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-08 19:51:40</sys_created_on>
+            <sys_id>c2b17bb293c40310d5303f6efaba100f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Customer Information" display_value="Customer Information" name="x_1974733_auto_s_1_booking_request" sys_domain="global" view="Default view">50a2f1d29304c310d5303f6efaba10d1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-08 19:51:40</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>appointment_date</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-08 19:51:40</sys_created_on>
+            <sys_id>8eb17bb293c40310d5303f6efaba100f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Customer Information" display_value="Customer Information" name="x_1974733_auto_s_1_booking_request" sys_domain="global" view="Default view">50a2f1d29304c310d5303f6efaba10d1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-08 19:51:40</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-08 19:51:40</sys_created_on>
+            <sys_id>4ab17bb293c40310d5303f6efaba1010</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Customer Information" display_value="Customer Information" name="x_1974733_auto_s_1_booking_request" sys_domain="global" view="Default view">50a2f1d29304c310d5303f6efaba10d1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-08 19:51:40</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>mechanic_assigned</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-08 19:51:40</sys_created_on>
+            <sys_id>06b17bb293c40310d5303f6efaba1011</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Customer Information" display_value="Customer Information" name="x_1974733_auto_s_1_booking_request" sys_domain="global" view="Default view">50a2f1d29304c310d5303f6efaba10d1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-08 19:51:40</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>status</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-08 19:51:40</sys_created_on>
+            <sys_id>ceb17bb293c40310d5303f6efaba1011</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Customer Information" display_value="Customer Information" name="x_1974733_auto_s_1_booking_request" sys_domain="global" view="Default view">50a2f1d29304c310d5303f6efaba10d1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-08 19:51:40</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>preferred_appointment_dates</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-12 14:49:13</sys_created_on>
+            <sys_id>2ed2970093108b10d5303f6efaba100e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Customer Information" display_value="Customer Information" name="x_1974733_auto_s_1_booking_request" sys_domain="global" view="Default view">50a2f1d29304c310d5303f6efaba10d1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-12 14:49:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Customer Information</caption>
+            <header>false</header>
+            <name>x_1974733_auto_s_1_booking_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-06 21:19:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>50a2f1d29304c310d5303f6efaba10d1</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_name>x_1974733_auto_s_1_booking_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+            <sys_update_name>sys_ui_section_50a2f1d29304c310d5303f6efaba10d1</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-08 16:42:31</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

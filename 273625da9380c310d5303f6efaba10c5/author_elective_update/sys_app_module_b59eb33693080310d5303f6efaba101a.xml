@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="Auto ServiceHub 2">540c35969344c310d5303f6efaba1029</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>NEW</link_type>
+        <map_page/>
+        <mobile_title>Create New Booking </mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1974733_auto_s_1_customers</name>
+        <order>400</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-08 20:53:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b59eb33693080310d5303f6efaba101a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create New Booking </sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Auto ServiceHub 2" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_app_module_b59eb33693080310d5303f6efaba101a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-08 20:53:34</sys_updated_on>
+        <timeline_page/>
+        <title>Create New Booking </title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</application>
+        <file_path/>
+        <instance_id>4e8772cb93d82e10d9f6ddd548373c91</instance_id>
+        <instance_name>dev303711</instance_name>
+        <name>sys_app_module_b59eb33693080310d5303f6efaba101a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Auto ServiceHub 2">540c35969344c310d5303f6efaba1029</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>NEW</link_type><map_page/><mobile_title>Create New Booking </mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_1974733_auto_s_1_customers</name><order>400</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-08 20:53:34</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b59eb33693080310d5303f6efaba101a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Create New Booking </sys_name><sys_overrides/><sys_package display_value="Auto ServiceHub 2" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package><sys_policy/><sys_scope display_value="Auto ServiceHub 2">273625da9380c310d5303f6efaba10c5</sys_scope><sys_update_name>sys_app_module_b59eb33693080310d5303f6efaba101a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-08 20:53:34</sys_updated_on><timeline_page/><title>Create New Booking </title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-1204864284</payload_hash>
+        <record_name>Create New Booking </record_name>
+        <reverted_from/>
+        <source>a33625da9380c310d5303f6efaba10cc</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-08 20:53:34</sys_created_on>
+        <sys_id>b0efffbe93080310d5303f6efaba1080</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d6edf338f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-08 20:53:34</sys_updated_on>
+        <type>Module</type>
+        <update_guid>70efffbeb20803103409fab5f257dd7f</update_guid>
+        <update_guid_history>70efffbeb20803103409fab5f257dd7f:-1204864284</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Create New Booking ">66df201b938c8310d5303f6efaba106a</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-09 19:01:37</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>31f5076a65dc4758abcb5b6a9ab92240</sys_id>
+        <sys_metadata>b59eb33693080310d5303f6efaba101a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create New Booking </sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_scope_delete display_value="">271371ac8e0c4db4856dfd895c2f7604</sys_scope_delete>
+        <sys_update_name>sys_app_module_b59eb33693080310d5303f6efaba101a</sys_update_name>
+        <sys_update_version display_value="sys_app_module_b59eb33693080310d5303f6efaba101a">b0efffbe93080310d5303f6efaba1080</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-09 19:01:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

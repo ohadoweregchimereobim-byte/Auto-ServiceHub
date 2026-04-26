@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>customer_name</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Script for FullName </name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue === '') {
+        g_form.hideFieldMsg('customer', true);
+        return;
+    }
+
+    // 1. Clear messages immediately so the feedback feels "fresh"
+    g_form.hideFieldMsg('customer', true);
+
+    // 2. Numeric Check
+    // This regex detects if the input contains ONLY numbers and spaces
+    var isPurelyNumeric = /^[0-9\s]+$/.test(newValue);
+
+    if (isPurelyNumeric) {
+        // This puts the red message directly under the field
+        g_form.showFieldMsg('customer', "Numbers-only not allowed! Mr Bean don't be a Bum!", 'error');
+
+        // This pops a global alert at the top of the portal page
+        g_form.addErrorMessage("Mr Bean don't be a Bum! Fix the customer name.");
+
+        return; // Stop execution here so it doesn't try to format numbers
+    }
+
+    // 3. Auto-Formatting to Title Case (if it's not numeric)
+    var cleanValue = newValue.trim();
+    if (cleanValue.length > 0) {
+        var formattedName = cleanValue.toLowerCase().split(' ').map(function(word) {
+            return word.charAt(0).toUpperCase() + word.slice(1);
+        }).join(' ');
+
+        if (newValue !== formattedName) {
+            g_form.setValue('customer', formattedName);
+            // Optional: notifying the user of the auto-fix
+            g_form.showFieldMsg('customer', 'Name auto-formatted.', 'info');
+        }
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-20 19:15:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3edb1dfa935c8f50d5303f6efaba1024</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Script for FullName </sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_script_client_3edb1dfa935c8f50d5303f6efaba1024</sys_update_name>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-22 09:21:17</sys_updated_on>
+        <table>x_1974733_auto_s_1_booking_request</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</application>
+        <file_path/>
+        <instance_id>4e8772cb93d82e10d9f6ddd548373c91</instance_id>
+        <instance_name>dev303711</instance_name>
+        <name>sys_script_client_3edb1dfa935c8f50d5303f6efaba1024</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;customer_name&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Script for FullName &lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue === '') {
+        g_form.hideFieldMsg('customer', true);
+        return;
+    }
+
+    // 1. Clear messages immediately so the feedback feels "fresh"
+    g_form.hideFieldMsg('customer', true);
+
+    // 2. Numeric Check
+    // This regex detects if the input contains ONLY numbers and spaces
+    var isPurelyNumeric = /^[0-9\s]+$/.test(newValue);
+
+    if (isPurelyNumeric) {
+        // This puts the red message directly under the field
+        g_form.showFieldMsg('customer', "Numbers-only not allowed! Mr Bean don't be a Bum!", 'error');
+
+        // This pops a global alert at the top of the portal page
+        g_form.addErrorMessage("Mr Bean don't be a Bum! Fix the customer name.");
+
+        return; // Stop execution here so it doesn't try to format numbers
+    }
+
+    // 3. Auto-Formatting to Title Case (if it's not numeric)
+    var cleanValue = newValue.trim();
+    if (cleanValue.length &gt; 0) {
+        var formattedName = cleanValue.toLowerCase().split(' ').map(function(word) {
+            return word.charAt(0).toUpperCase() + word.slice(1);
+        }).join(' ');
+
+        if (newValue !== formattedName) {
+            g_form.setValue('customer', formattedName);
+            // Optional: notifying the user of the auto-fix
+            g_form.showFieldMsg('customer', 'Name auto-formatted.', 'info');
+        }
+    }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;HabeebSolalu&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-04-20 19:15:10&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;3edb1dfa935c8f50d5303f6efaba1024&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;Script for FullName &lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1"&gt;273625da9380c310d5303f6efaba10c5&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Auto ServiceHub 2.1"&gt;273625da9380c310d5303f6efaba10c5&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_3edb1dfa935c8f50d5303f6efaba1024&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;HabeebSolalu&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-22 09:21:17&lt;/sys_updated_on&gt;&lt;table&gt;x_1974733_auto_s_1_booking_request&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1382390101</payload_hash>
+        <record_name>Script for FullName </record_name>
+        <reverted_from/>
+        <source>3325960393544390d5303f6efaba10db</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-22 09:21:17</sys_created_on>
+        <sys_id>1cb7a55f939c8390d5303f6efaba10d5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19db47e6e5e0000001</sys_recorded_at>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-22 09:21:17</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>d8b7a55fe39c8390cae639e1d353b2d4</update_guid>
+        <update_guid_history>d8b7a55fe39c8390cae639e1d353b2d4:1382390101,05236517819c8390830be7a30605f025:122189792,b912edb6399c8f50608e4f79f144a7ff:913736852,64afd136a79c8f503ba97653f7054010:2094613982,d07c917e6a5c8f509c723f34d3ea6358:-190388474</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-22 10:13:58</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>781060b200464b6b8f19eb9fad136451</sys_id>
+        <sys_metadata>3edb1dfa935c8f50d5303f6efaba1024</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Script for FullName </sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_parent display_value="Booking Requests">7b92f1d29304c310d5303f6efaba1039</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_scope_delete display_value="">271371ac8e0c4db4856dfd895c2f7604</sys_scope_delete>
+        <sys_update_name>sys_script_client_3edb1dfa935c8f50d5303f6efaba1024</sys_update_name>
+        <sys_update_version display_value="sys_script_client_3edb1dfa935c8f50d5303f6efaba1024">1cb7a55f939c8390d5303f6efaba10d5</sys_update_version>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-22 10:13:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

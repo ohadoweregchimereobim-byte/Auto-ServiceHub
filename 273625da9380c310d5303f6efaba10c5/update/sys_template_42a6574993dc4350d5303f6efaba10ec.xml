@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_template">
+    <sys_template action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <global>true</global>
+        <group/>
+        <groups/>
+        <link_element/>
+        <name>Article 1: How to Book a Service</name>
+        <next/>
+        <next_child/>
+        <roles/>
+        <short_description/>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>sys_template</sys_class_name>
+        <sys_created_by>LamaHamoud</sys_created_by>
+        <sys_created_on>2026-04-15 17:41:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>42a6574993dc4350d5303f6efaba10ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Article 1: How to Book a Service</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_template_42a6574993dc4350d5303f6efaba10ec</sys_update_name>
+        <sys_updated_by>LamaHamoud</sys_updated_by>
+        <sys_updated_on>2026-04-15 17:41:52</sys_updated_on>
+        <table>kb_knowledge_base</table>
+        <template>direct=false^display_attachments=false^short_description=Learn how to schedule a vehicle service quickly and easily.^text=&lt;h2 data-end="241" data-start="203" data-section-id="1sxbh5g"&gt;Article 1: How to Book a Service&lt;/h2&gt;
+&lt;p data-end="326" data-start="242"&gt;Short Description:&lt;br data-end="267" data-start="264"&gt;Learn how to schedule a vehicle service quickly and easily.&lt;/p&gt;
+&lt;p data-end="381" data-start="328"&gt;Content:&lt;br data-end="343" data-start="340"&gt;To book a service with AutoServiceHub:&lt;/p&gt;
+&lt;ol style="list-style-position: inside;" data-end="579" data-start="383"&gt;
+&lt;li data-end="414" data-start="383" data-section-id="1hck7bt"&gt;Go to the Service Portal&lt;/li&gt;
+&lt;li data-end="445" data-start="415" data-section-id="ybckbn"&gt;Click on Book a Service&lt;/li&gt;
+&lt;li data-end="486" data-start="446" data-section-id="10gutws"&gt;Select the type of service you need&lt;/li&gt;
+&lt;li data-end="527" data-start="487" data-section-id="vwjd3w"&gt;Choose your preferred date and time&lt;/li&gt;
+&lt;li data-end="559" data-start="528" data-section-id="191vlb1"&gt;Enter your vehicle details&lt;/li&gt;
+&lt;li data-end="579" data-start="560" data-section-id="of4c6f"&gt;Click Submit&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p data-end="654" data-start="581"&gt;You will receive a confirmation once your request is successfully booked.&lt;/p&gt;^valid_to=2100-01-01^EQ</template>
+        <user display_value="Lama Hamoud">e054bbf693c40310d5303f6efaba10ae</user>
+        <view/>
+    </sys_template>
+</record_update>

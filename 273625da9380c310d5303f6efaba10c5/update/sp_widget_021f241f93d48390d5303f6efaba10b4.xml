@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[function ($rootScope) {
+    var c = this;
+    var data = c.data; // FIX: was implicit global (missing var)
+
+    c.selectedDates = [];
+    c.picker = null;
+
+    c.$onInit = function () {
+        var cssUrl = '/sys_attachment.do?sys_id=5311f4e48372261096171080deaad388';
+        var jsUrl  = '/sys_attachment.do?sys_id=4121fc648372261096171080deaad3b6';
+
+        loadCss(cssUrl)
+            .then(function () { return loadScript(jsUrl); })
+            .then(function () { initializeCalendar(); })
+            .catch(function (err) { console.error('Failed to load Flatpickr resources:', err); });
+    };
+
+    function loadCss(url) {
+        return new Promise(function (resolve, reject) {
+            var link = document.createElement('link');
+            link.rel = 'stylesheet';
+            link.href = url;
+            link.onload = resolve;
+            link.onerror = reject;
+            document.head.appendChild(link);
+        });
+    }
+
+    function loadScript(url) {
+        return new Promise(function (resolve, reject) {
+            var script = document.createElement('script');
+            script.src = url;
+            script.onload = resolve;
+            script.onerror = reject;
+            document.head.appendChild(script);
+        });
+    }
+
+    // FIX: replaced hardcoded +3hr UTC offset with locale-aware date formatting
+    function toLocalDateString(date) {
+        return date.toLocaleDateString('en-CA'); // returns YYYY-MM-DD in local time
+    }
+
+    function initializeCalendar() {
+        c.picker = flatpickr('#calendar', {
+            mode: 'multiple',
+            dateFormat: 'Y-m-d',
+            allowInput: false,
+
+            // FIX: c.initialDates wired from data.initialDates (set in server script)
+            defaultDate: data.initialDates
+                ? data.initialDates.split(',').map(function (d) { return d.trim(); })
+                : [],
+
+            disable: [
+                function (inputDate) {
+                    // FIX: block future months when allowFutureDate is 'false' (was 'true')
+                    if (data.allowFutureDate === 'true') {
+                        return false;
+                    }
+                    var now = new Date();
+                    var year  = inputDate.getFullYear();
+                    var month = inputDate.getMonth();
+                    return year > now.getFullYear() ||
+                           (year === now.getFullYear() && month > now.getMonth());
+                }
+            ],
+
+            onChange: function (selectedDates) {
+                c.selectedDates = selectedDates.map(function (d) {
+                    return toLocalDateString(d); // FIX: no more hardcoded +3hr offset
+                });
+
+                if (data.rangeWithinMonth === 'true') {
+                    if (selectedDates.length > 0) {
+                        var first = selectedDates[0];
+                        var year  = first.getFullYear();
+                        var month = first.getMonth() + 1; // 1-based for Flatpickr strings
+
+                        c.picker.set('minDate', year + '-' + month + '-01');
+
+                        // FIX: day 0 of next month = last day of current month, no +1 needed
+                        var lastDay = new Date(year, month, 0).getDate();
+                        c.picker.set('maxDate', year + '-' + month + '-' + lastDay);
+                    } else {
+                        c.picker.set('minDate', '');
+                        c.picker.set('maxDate', '');
+                    }
+                }
+
+                $rootScope.$applyAsync();
+                // onChange only broadcasts; final validation + postMessage is in submitDates()
+            }
+        });
+    }
+
+    c.submitDates = function () {
+        if (!c.selectedDates.length) {
+            alert('Please select at least one date.');
+            return;
+        }
+
+        var dateObjects = c.selectedDates.map(function (d) { return new Date(d); });
+        var first        = dateObjects[0];
+        var firstMonth   = first.getMonth();
+        var firstYear    = first.getFullYear();
+        var today        = new Date();
+
+        // FIX: guard is now === 'false' (was === 'true') — blocks future when NOT allowed
+        if (data.allowFutureDate === 'false') {
+            if (firstYear > today.getFullYear() ||
+                (firstYear === today.getFullYear() && firstMonth > today.getMonth())) {
+                alert('Selected month cannot be in the future.');
+                return;
+            }
+        }
+
+        if (data.rangeWithinMonth === 'true') {
+            for (var i = 1; i < dateObjects.length; i++) {
+                if (dateObjects[i].getMonth()    !== firstMonth ||
+                    dateObjects[i].getFullYear() !== firstYear) {
+                    alert('All selected dates must be within the same month and year.');
+                    return;
+                }
+            }
+        }
+
+        window.parent.postMessage({
+            type: 'fj_ml_custom_multidateselector_widget_submit',
+            payload: JSON.stringify(c.selectedDates)
+        }, '*');
+    };
+
+    c.cancel = function () {
+        c.picker.clear();
+        c.picker.set('minDate', '');
+        c.picker.set('maxDate', '');
+        window.parent.postMessage({
+            type: 'fj_ml_custom_multidateselector_widget_cancel',
+            payload: ''
+        }, '*');
+    };
+}]]></client_script>
+        <controller_as>c</controller_as>
+        <css/>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>fj_ml_custom_multidate_selector_widget</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>FJ ML Custom MultiDate Selector Widget</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function () {
+
+    data.allowFutureDate = gs.getProperty(
+        'fj_ml_custom_multidateselector_widget_future_dates'
+    );
+
+    data.rangeWithinMonth = gs.getProperty(
+        'fj_ml_custom_multidateselector_widget_range_monthly'
+    );
+
+    // FIX: populate initialDates so the client-side defaultDate option works.
+    // Pass a comma-separated list of YYYY-MM-DD strings, e.g. from a URL param
+    // or a related record. Leave blank if no pre-selection is needed.
+    var initialDatesParam = $sp.getParameter('initial_dates'); // e.g. "2025-07-01,2025-07-15"
+    data.initialDates = initialDatesParam || '';
+
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-22 05:14:01</sys_created_on>
+        <sys_id>021f241f93d48390d5303f6efaba10b4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>FJ ML Custom MultiDate Selector Widget</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sp_widget_021f241f93d48390d5303f6efaba10b4</sys_update_name>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-22 05:33:18</sys_updated_on>
+        <template><![CDATA[<div class="fj_ml_custom_multidateselector_widget-calendar-container">
+
+  <p ng-if="c.data.allowFutureDate === 'false'" style="color: red;">
+    Dates must be in the past
+  </p>
+  <p ng-if="c.data.rangeWithinMonth === 'true'" style="color: red;">
+    Dates must be within the same month
+  </p>
+
+  <h3>Select Multiple Dates</h3>
+
+  <input id="calendar" type="text" placeholder="Select dates" readonly
+         style="width: 100%; padding: 8px; font-size: 16px;" />
+
+  <div class="buttons">
+    <button class="btn btn-primary" ng-click="c.submitDates()">Submit</button>
+    <button class="btn btn-secondary" ng-click="c.cancel()">Clear</button>
+  </div>
+
+</div>]]></template>
+    </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>021f241f93d48390d5303f6efaba10b4</id>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-22 05:14:01</sys_created_on>
+        <sys_id>5a1f241f93d48390d5303f6efaba10ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-22 05:14:01</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

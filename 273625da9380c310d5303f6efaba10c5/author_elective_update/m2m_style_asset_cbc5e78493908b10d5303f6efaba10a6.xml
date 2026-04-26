@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="m2m_style_asset">
+    <m2m_style_asset action="DELETE">
+        <asset display_value="ChatGPT Image Apr 12, 2026, 05_06_39 PM (1)">f2c5278493908b10d5303f6efaba102a</asset>
+        <properties>{
+  "position": "header_logo"
+}</properties>
+        <style display_value="Imagery">aae163cc93508b10d5303f6efaba1058</style>
+        <sys_class_name>m2m_style_asset</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-12 16:11:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>cbc5e78493908b10d5303f6efaba10a6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Auto ServiceHub 2" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>m2m_style_asset_cbc5e78493908b10d5303f6efaba10a6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-12 16:11:59</sys_updated_on>
+    </m2m_style_asset>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</application>
+        <file_path/>
+        <instance_id>4e8772cb93d82e10d9f6ddd548373c91</instance_id>
+        <instance_name>dev303711</instance_name>
+        <name>m2m_style_asset_cbc5e78493908b10d5303f6efaba10a6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="m2m_style_asset"><m2m_style_asset action="INSERT_OR_UPDATE"><asset display_value="ChatGPT Image Apr 12, 2026, 05_06_39 PM (1)">f2c5278493908b10d5303f6efaba102a</asset><properties>{
+  "position": "header_logo"
+}</properties><style display_value="Imagery">aae163cc93508b10d5303f6efaba1058</style><sys_class_name>m2m_style_asset</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-12 16:11:59</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>cbc5e78493908b10d5303f6efaba10a6</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Auto ServiceHub 2" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package><sys_policy/><sys_scope display_value="Auto ServiceHub 2">273625da9380c310d5303f6efaba10c5</sys_scope><sys_update_name>m2m_style_asset_cbc5e78493908b10d5303f6efaba10a6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-12 16:11:59</sys_updated_on></m2m_style_asset></record_update>]]></payload>
+        <payload_hash>1496084486</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>a33625da9380c310d5303f6efaba10cc</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-12 16:11:59</sys_created_on>
+        <sys_id>8fc5e78493908b10d5303f6efaba10aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d8276d7840000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-12 16:11:59</sys_updated_on>
+        <type>UX Style Assets</type>
+        <update_guid>4fc5e7845a908b106008f35dba0360a9</update_guid>
+        <update_guid_history>4fc5e7845a908b106008f35dba0360a9:1496084486</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">35fbafc093d08b10d5303f6efaba103b</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-12 16:38:56</sys_created_on>
+        <sys_db_object display_value="" name="m2m_style_asset">m2m_style_asset</sys_db_object>
+        <sys_id>063c2d0c76554a168e85512e6e7be2c9</sys_id>
+        <sys_metadata>cbc5e78493908b10d5303f6efaba10a6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_scope_delete display_value="">271371ac8e0c4db4856dfd895c2f7604</sys_scope_delete>
+        <sys_update_name>m2m_style_asset_cbc5e78493908b10d5303f6efaba10a6</sys_update_name>
+        <sys_update_version display_value="m2m_style_asset_cbc5e78493908b10d5303f6efaba10a6">8fc5e78493908b10d5303f6efaba10aa</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-12 16:38:56</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

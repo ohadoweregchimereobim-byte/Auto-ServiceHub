@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1974733_auto_s_1_booking_request</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Set SLA Deadline on Insert</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+    
+    if (current.appointment_date.nil()) {
+        return;
+    }
+    
+    var appointmentTime = new GlideDateTime(current.appointment_date);
+    var serviceType = current.service_type.toString();
+    
+    if (serviceType == 'Oil Change') {
+        appointmentTime.addSeconds(3600);
+    } else if (serviceType == 'MOT') {
+        appointmentTime.addSeconds(7200);
+    } else if (serviceType == 'Full Service') {
+        appointmentTime.addSeconds(10800);
+    } else if (serviceType == 'Diagnostics') {
+        appointmentTime.addSeconds(5400);
+    } else {
+        appointmentTime.addSeconds(7200);
+    }
+    
+    current.sla_deadline = appointmentTime;
+    
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-16 11:38:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f26c8bd5939cc350d5303f6efaba1081</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Set SLA Deadline on Insert</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_script_f26c8bd5939cc350d5303f6efaba1081</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 11:42:06</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=f26c8bd5939cc350d5303f6efaba1081"/>
+</record_update>

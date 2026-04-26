@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_template">
+    <sys_template action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <global>true</global>
+        <group/>
+        <groups/>
+        <link_element/>
+        <name>Tyre Change Service – Description</name>
+        <next/>
+        <next_child/>
+        <roles/>
+        <short_description>Tyre Change Service Description</short_description>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>sys_template</sys_class_name>
+        <sys_created_by>LamaHamoud</sys_created_by>
+        <sys_created_on>2026-04-21 15:16:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>90ae69cb93dc0390d5303f6efaba10db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Tyre Change Service – Description</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_template_90ae69cb93dc0390d5303f6efaba10db</sys_update_name>
+        <sys_updated_by>LamaHamoud</sys_updated_by>
+        <sys_updated_on>2026-04-21 15:16:03</sys_updated_on>
+        <table>kb_knowledge</table>
+        <template>direct=false^text=&lt;h2 data-end="341" data-start="326" data-section-id="1og5t7q"&gt;&lt;span role="text"&gt;Overview&lt;/span&gt;&lt;/h2&gt;
+&lt;p data-end="598" data-start="342"&gt;A tyre change service involves removing worn, damaged, or unsuitable tyres from a vehicle and replacing them with new or approved tyres. This service ensures vehicle safety, improves driving performance, and maintains compliance with road safety standards.&lt;/p&gt;
+&lt;hr data-end="603" data-start="600"&gt;
+&lt;h2 data-end="631" data-start="605" data-section-id="ij88xq"&gt;&lt;span role="text"&gt;Service Description&lt;/span&gt;&lt;/h2&gt;
+&lt;p data-end="887" data-start="632"&gt;The Tyre Change Service includes inspection of existing tyres, removal of old or damaged tyres, installation of new tyres, and balancing to ensure safe vehicle operation. The service may also include checking tyre pressure and wheel alignment if required.&lt;/p&gt;
+&lt;hr data-end="892" data-start="889"&gt;
+&lt;h2 data-end="917" data-start="894" data-section-id="fw8kt"&gt;&lt;span role="text"&gt;What Is Included&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1102" data-start="918"&gt;
+&lt;li data-end="958" data-start="918" data-section-id="49oehr"&gt;Inspection of current tyre condition&lt;/li&gt;
+&lt;li data-end="995" data-start="959" data-section-id="cccar4"&gt;Removal of worn or damaged tyres&lt;/li&gt;
+&lt;li data-end="1025" data-start="996" data-section-id="axkl7s"&gt;Installation of new tyres&lt;/li&gt;
+&lt;li data-end="1045" data-start="1026" data-section-id="ad2dyw"&gt;Wheel balancing&lt;/li&gt;
+&lt;li data-end="1074" data-start="1046" data-section-id="9cte54"&gt;Tyre pressure adjustment&lt;/li&gt;
+&lt;li data-end="1102" data-start="1075" data-section-id="bw58pc"&gt;Basic safety inspection&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1107" data-start="1104"&gt;
+&lt;h2 data-end="1139" data-start="1109" data-section-id="zo6ogy"&gt;&lt;span role="text"&gt;Service Request Process&lt;/span&gt;&lt;/h2&gt;
+&lt;ol style="list-style-position: inside;" data-end="1483" data-start="1140"&gt;
+&lt;li data-end="1187" data-start="1140" data-section-id="5kn3uu"&gt;Submit a request via the ServiceNow Portal&lt;/li&gt;
+&lt;li data-end="1245" data-start="1188" data-section-id="12lz407"&gt;Select Vehicle Maintenance &amp;rarr; Tyre Change Service&lt;/li&gt;
+&lt;li data-end="1314" data-start="1246" data-section-id="mg5ul3"&gt;Provide vehicle details (vehicle ID, model, tyre size, mileage)&lt;/li&gt;
+&lt;li data-end="1387" data-start="1315" data-section-id="3hl7de"&gt;Specify reason for tyre change (wear, damage, seasonal replacement)&lt;/li&gt;
+&lt;li data-end="1435" data-start="1388" data-section-id="13q9b3g"&gt;Select preferred service date and location&lt;/li&gt;
+&lt;li data-end="1483" data-start="1436" data-section-id="1l6iyl2"&gt;Receive confirmation from the service team&lt;/li&gt;
+&lt;/ol&gt;
+&lt;hr data-end="1488" data-start="1485"&gt;
+&lt;h2 data-end="1509" data-start="1490" data-section-id="sxwc4t"&gt;&lt;span role="text"&gt;Service Time&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1590" data-start="1510"&gt;
+&lt;li data-end="1590" data-start="1510" data-section-id="9gn6ot"&gt;Estimated duration: 45&amp;ndash;90 minutes (depending on number of tyres and condition)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1595" data-start="1592"&gt;
+&lt;h2 data-end="1632" data-start="1597" data-section-id="10a617k"&gt;&lt;span role="text"&gt;When to Request This Service&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1794" data-start="1633"&gt;
+&lt;li data-end="1656" data-start="1633" data-section-id="14891n7"&gt;Worn-out tyre tread&lt;/li&gt;
+&lt;li data-end="1687" data-start="1657" data-section-id="l3udop"&gt;Punctured or damaged tyres&lt;/li&gt;
+&lt;li data-end="1745" data-start="1688" data-section-id="1rdu3tb"&gt;Seasonal tyre replacement (e.g., winter/summer tyres)&lt;/li&gt;
+&lt;li data-end="1794" data-start="1746" data-section-id="136pglr"&gt;Uneven tyre wear affecting driving stability&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1799" data-start="1796"&gt;
+&lt;h2 data-end="1816" data-start="1801" data-section-id="asdj0h"&gt;&lt;span role="text"&gt;Benefits&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1979" data-start="1817"&gt;
+&lt;li data-end="1858" data-start="1817" data-section-id="1bi5waz"&gt;Improves vehicle safety and stability&lt;/li&gt;
+&lt;li data-end="1887" data-start="1859" data-section-id="1g1dbb0"&gt;Enhances fuel efficiency&lt;/li&gt;
+&lt;li data-end="1929" data-start="1888" data-section-id="o1r75s"&gt;Provides better road grip and control&lt;/li&gt;
+&lt;li data-end="1979" data-start="1930" data-section-id="149t46c"&gt;Reduces risk of accidents due to tyre failure&lt;/li&gt;
+&lt;/ul&gt;^EQ</template>
+        <user display_value="Lama Hamoud">e054bbf693c40310d5303f6efaba10ae</user>
+        <view/>
+    </sys_template>
+</record_update>

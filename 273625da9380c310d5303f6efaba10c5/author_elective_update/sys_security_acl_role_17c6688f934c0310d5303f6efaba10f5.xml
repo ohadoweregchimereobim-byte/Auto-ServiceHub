@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-08 23:44:42</sys_created_on>
+        <sys_id>17c6688f934c0310d5303f6efaba10f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.x_1974733_auto_s_1.Manager</sys_name>
+        <sys_package display_value="Auto ServiceHub 2" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_security_acl display_value="">5ec6288f934c0310d5303f6efaba1058</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_17c6688f934c0310d5303f6efaba10f5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-08 23:44:42</sys_updated_on>
+        <sys_user_role display_value="x_1974733_auto_s_1.Manager" name="x_1974733_auto_s_1.Manager">57aadf3693040310d5303f6efaba1085</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</application>
+        <file_path/>
+        <instance_id>4e8772cb93d82e10d9f6ddd548373c91</instance_id>
+        <instance_name>dev303711</instance_name>
+        <name>sys_security_acl_role_17c6688f934c0310d5303f6efaba10f5</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-08 23:44:42</sys_created_on><sys_id>17c6688f934c0310d5303f6efaba10f5</sys_id><sys_mod_count>0</sys_mod_count><sys_name>.x_1974733_auto_s_1.Manager</sys_name><sys_package display_value="Auto ServiceHub 2" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package><sys_policy/><sys_scope display_value="Auto ServiceHub 2">273625da9380c310d5303f6efaba10c5</sys_scope><sys_security_acl display_value="">5ec6288f934c0310d5303f6efaba1058</sys_security_acl><sys_update_name>sys_security_acl_role_17c6688f934c0310d5303f6efaba10f5</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-08 23:44:42</sys_updated_on><sys_user_role display_value="x_1974733_auto_s_1.Manager" name="x_1974733_auto_s_1.Manager">57aadf3693040310d5303f6efaba1085</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-332274237</payload_hash>
+        <record_name>.x_1974733_auto_s_1.Manager</record_name>
+        <reverted_from/>
+        <source>a33625da9380c310d5303f6efaba10cc</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-08 23:44:42</sys_created_on>
+        <sys_id>230760cf934c0310d5303f6efaba10d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d6f7be1c50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-08 23:44:42</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>ef0760cf5f4c03103729ea9bca7196d2</update_guid>
+        <update_guid_history>ef0760cf5f4c03103729ea9bca7196d2:-332274237</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value=".x_1974733_auto_s_1.Manager">cbbf68d7938c8310d5303f6efaba103f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-09 19:01:06</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>859dd66eb0184fdba12d4ee1c3d9ae41</sys_id>
+        <sys_metadata>17c6688f934c0310d5303f6efaba10f5</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.x_1974733_auto_s_1.Manager</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_parent display_value="">5ec6288f934c0310d5303f6efaba1058</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_scope_delete display_value="">271371ac8e0c4db4856dfd895c2f7604</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_17c6688f934c0310d5303f6efaba10f5</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_17c6688f934c0310d5303f6efaba10f5">230760cf934c0310d5303f6efaba10d4</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-09 19:01:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_template">
+    <sys_template action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <global>true</global>
+        <group/>
+        <groups/>
+        <link_element/>
+        <name>Oil change Service </name>
+        <next/>
+        <next_child/>
+        <roles/>
+        <short_description>Oil Change Service – Description</short_description>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>sys_template</sys_class_name>
+        <sys_created_by>LamaHamoud</sys_created_by>
+        <sys_created_on>2026-04-21 15:07:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>679c25c793dc0390d5303f6efaba106e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Oil change Service </sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_template_679c25c793dc0390d5303f6efaba106e</sys_update_name>
+        <sys_updated_by>LamaHamoud</sys_updated_by>
+        <sys_updated_on>2026-04-21 15:07:25</sys_updated_on>
+        <table>kb_knowledge</table>
+        <template>text=&lt;p&gt;The Oil Change Service includes draining the old engine oil, replacing it with manufacturer-recommended oil, and installing a new oil filter. The service may also include a basic vehicle inspection to check for leaks, fluid levels, and general engine condition.&lt;/p&gt;
+&lt;h2 data-end="949" data-start="926" data-section-id="fw8kt"&gt;&lt;span role="text"&gt;What Is Included&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1157" data-start="950"&gt;
+&lt;li data-end="978" data-start="950" data-section-id="3corjv"&gt;Draining used engine oil&lt;/li&gt;
+&lt;li data-end="1016" data-start="979" data-section-id="1xmaub5"&gt;Replacing engine oil with new oil&lt;/li&gt;
+&lt;li data-end="1041" data-start="1017" data-section-id="1omddbf"&gt;Replacing oil filter&lt;/li&gt;
+&lt;li data-end="1083" data-start="1042" data-section-id="5cdtsn"&gt;Basic inspection of engine components&lt;/li&gt;
+&lt;li data-end="1157" data-start="1084" data-section-id="19dvdgi"&gt;Checking fluid levels (coolant, brake fluid, windshield washer fluid)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 data-end="1194" data-start="1164" data-section-id="zo6ogy"&gt;&lt;span role="text"&gt;Service Request Process&lt;/span&gt;&lt;/h2&gt;
+&lt;ol style="list-style-position: inside;" data-end="1465" data-start="1195"&gt;
+&lt;li data-end="1250" data-start="1195" data-section-id="1iiw4ez"&gt;Submit a service request via the ServiceNow Portal&lt;/li&gt;
+&lt;li data-end="1307" data-start="1251" data-section-id="1uxui6v"&gt;Select Vehicle Maintenance &amp;rarr; Oil Change Service&lt;/li&gt;
+&lt;li data-end="1369" data-start="1308" data-section-id="1a4y6bu"&gt;Provide vehicle details (vehicle number, model, mileage)&lt;/li&gt;
+&lt;li data-end="1417" data-start="1370" data-section-id="167dxaw"&gt;Choose preferred service date and location&lt;/li&gt;
+&lt;li data-end="1465" data-start="1418" data-section-id="1ja511x"&gt;Receive confirmation from the service team&lt;/li&gt;
+&lt;/ol&gt;
+&lt;hr data-end="1470" data-start="1467"&gt;
+&lt;h2 data-end="1511" data-start="1472" data-section-id="knxcnp"&gt;&lt;span role="text"&gt;Service Frequency Recommendation&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1640" data-start="1512"&gt;
+&lt;li data-end="1573" data-start="1512" data-section-id="1aupq31"&gt;Every 5,000&amp;ndash;10,000 km (or as per manufacturer guidelines)&lt;/li&gt;
+&lt;li data-end="1640" data-start="1574" data-section-id="1a04he0"&gt;More frequent changes for heavy-duty or high-performance usage&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1645" data-start="1642"&gt;
+&lt;h2 data-end="1666" data-start="1647" data-section-id="sxwc4t"&gt;&lt;span role="text"&gt;Service Time&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1704" data-start="1667"&gt;
+&lt;li data-end="1704" data-start="1667" data-section-id="shifx1"&gt;Estimated duration: 30&amp;ndash;60 minutes&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1709" data-start="1706"&gt;
+&lt;h2 data-end="1726" data-start="1711" data-section-id="asdj0h"&gt;&lt;span role="text"&gt;Benefits&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1860" data-start="1727"&gt;
+&lt;li data-end="1758" data-start="1727" data-section-id="1jisbh3"&gt;Improves engine performance&lt;/li&gt;
+&lt;li data-end="1788" data-start="1759" data-section-id="n23k2a"&gt;Increases fuel efficiency&lt;/li&gt;
+&lt;li data-end="1831" data-start="1789" data-section-id="1ui086l"&gt;Prevents engine damage and overheating&lt;/li&gt;
+&lt;li data-end="1860" data-start="1832" data-section-id="9evbrj"&gt;Extends vehicle lifespan&lt;/li&gt;
+&lt;/ul&gt;^EQ</template>
+        <user display_value="Lama Hamoud">e054bbf693c40310d5303f6efaba10ae</user>
+        <view/>
+    </sys_template>
+</record_update>

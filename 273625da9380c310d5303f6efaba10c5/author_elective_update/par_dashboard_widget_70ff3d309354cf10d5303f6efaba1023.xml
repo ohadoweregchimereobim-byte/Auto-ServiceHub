@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">b243786c93980f10d5303f6efaba1005</canvas>
+        <component display_value="Indicator scorecard">9d31ba4d773ce32ef350d4555b673f6e</component>
+        <component_props>{"sourceType":"1","scorecardType":"list","indicatorGroup":"","indicators":[],"breakdowns":[],"aggregateId":"default","showBreakdownsOnly":false,"allowChangeBreakdown":false,"breakdownVisibilitySelector":false,"showBookmarkedOnly":false,"swapBreakdownsAsColumns":false,"nestedBreakdown":true,"metrics":{"fields":["lastScore"]},"query":"display=true^benchmarking=false","pageSize":"10","sortBy":"default","sortDir":"asc","followFilters":true,"showFilterElement":true,"showFavorite":true,"showIndicatorInfo":true,"showAlternateRowColors":true,"showRowDividers":false,"showColumnDividers":false,"showHeader":true,"headingLevel":2,"hideDevSettings":false,"headingVariant":false,"showHeaderSeparator":false,"heading":"Your KPIs","description":"","wrapTitle":false,"showBorder":true,"filterConfigurations":"@state.parFilters","colorSchemeId":"","enableDrilldown":true,"showFilterIcon":true,"useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true}</component_props>
+        <h>14</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-14 16:42:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>70ff3d309354cf10d5303f6efaba1023</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>par_dashboard_widget_70ff3d309354cf10d5303f6efaba1023</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 16:42:28</sys_updated_on>
+        <visualization/>
+        <w>20</w>
+        <widget_props/>
+        <x>12</x>
+        <y>12</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</application>
+        <file_path/>
+        <instance_id>4e8772cb93d82e10d9f6ddd548373c91</instance_id>
+        <instance_name>dev303711</instance_name>
+        <name>par_dashboard_widget_70ff3d309354cf10d5303f6efaba1023</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">b243786c93980f10d5303f6efaba1005</canvas><component display_value="Indicator scorecard">9d31ba4d773ce32ef350d4555b673f6e</component><component_props>{"sourceType":"1","scorecardType":"list","indicatorGroup":"","indicators":[],"breakdowns":[],"aggregateId":"default","showBreakdownsOnly":false,"allowChangeBreakdown":false,"breakdownVisibilitySelector":false,"showBookmarkedOnly":false,"swapBreakdownsAsColumns":false,"nestedBreakdown":true,"metrics":{"fields":["lastScore"]},"query":"display=true^benchmarking=false","pageSize":"10","sortBy":"default","sortDir":"asc","followFilters":true,"showFilterElement":true,"showFavorite":true,"showIndicatorInfo":true,"showAlternateRowColors":true,"showRowDividers":false,"showColumnDividers":false,"showHeader":true,"headingLevel":2,"hideDevSettings":false,"headingVariant":false,"showHeaderSeparator":false,"heading":"Your KPIs","description":"","wrapTitle":false,"showBorder":true,"filterConfigurations":"@state.parFilters","colorSchemeId":"","enableDrilldown":true,"showFilterIcon":true,"useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true}</component_props><h>14</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-14 16:42:28</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>70ff3d309354cf10d5303f6efaba1023</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package><sys_policy/><sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope><sys_update_name>par_dashboard_widget_70ff3d309354cf10d5303f6efaba1023</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-14 16:42:28</sys_updated_on><visualization/><w>20</w><widget_props/><x>12</x><y>12</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-1004460063</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>a33625da9380c310d5303f6efaba10cc</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-14 16:42:28</sys_created_on>
+        <sys_id>f8ff3d309354cf10d5303f6efaba1026</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d8cdf75ac0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 16:42:28</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>b8ff3d308d54cf102cbce6ecc35ebc25</update_guid>
+        <update_guid_history>b8ff3d308d54cf102cbce6ecc35ebc25:-1004460063</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">6052167493d4cf10d5303f6efaba10ef</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-14 18:02:43</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>10d2c12d5523471d8913338a05fee0f1</sys_id>
+        <sys_metadata>70ff3d309354cf10d5303f6efaba1023</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_scope_delete display_value="">271371ac8e0c4db4856dfd895c2f7604</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_70ff3d309354cf10d5303f6efaba1023</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_70ff3d309354cf10d5303f6efaba1023">f8ff3d309354cf10d5303f6efaba1026</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 18:02:43</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

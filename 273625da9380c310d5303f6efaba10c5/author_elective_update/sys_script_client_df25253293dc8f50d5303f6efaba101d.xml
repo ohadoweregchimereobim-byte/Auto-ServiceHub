@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>The script ensures we can capture preffered date in between</description>
+        <field>preferred_date</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Preferred appointment date Script </name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    // 1. Exit if the form is loading or the user cleared the picker
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    // 2. Get the existing list of dates from the display field
+    var displayField = 'selected_appointment_list'; // Change this to your hidden/list field name
+    var currentList = g_form.getValue(displayField);
+
+    // 3. Create an array from current list or start fresh
+    var dateArray = currentList ? currentList.split(', ') : [];
+
+    // 4. Check if the user already picked this exact time
+    if (dateArray.indexOf(newValue) > -1) {
+        g_form.showFieldMsg('preferred_appointment_date', 'This time is already in your list.', 'error');
+    } else if (dateArray.length >= 2) {
+        // Optional: Limit selection to exactly 2 dates as per your requirement
+        g_form.showFieldMsg('preferred_appointment_date', 'You can only select up to 2 dates.', 'error');
+    } else {
+        // 5. Add the new date to our collection
+        dateArray.push(newValue);
+
+        // 6. Update the display field with the full list
+        g_form.setValue(displayField, dateArray.join(', '));
+
+        // 7. Clear the picker so they can pick a second date immediately
+        g_form.clearValue('preferred_appointment_date');
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-20 20:01:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>df25253293dc8f50d5303f6efaba101d</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Preferred appointment date Script </sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_script_client_df25253293dc8f50d5303f6efaba101d</sys_update_name>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-21 12:41:41</sys_updated_on>
+        <table>x_1974733_auto_s_1_booking_request</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</application>
+        <file_path/>
+        <instance_id>4e8772cb93d82e10d9f6ddd548373c91</instance_id>
+        <instance_name>dev303711</instance_name>
+        <name>sys_script_client_df25253293dc8f50d5303f6efaba101d</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description&gt;The script ensures we can capture preffered date in between&lt;/description&gt;&lt;field&gt;preferred_date&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Preferred appointment date Script &lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    // 1. Exit if the form is loading or the user cleared the picker
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    // 2. Get the existing list of dates from the display field
+    var displayField = 'selected_appointment_list'; // Change this to your hidden/list field name
+    var currentList = g_form.getValue(displayField);
+
+    // 3. Create an array from current list or start fresh
+    var dateArray = currentList ? currentList.split(', ') : [];
+
+    // 4. Check if the user already picked this exact time
+    if (dateArray.indexOf(newValue) &gt; -1) {
+        g_form.showFieldMsg('preferred_appointment_date', 'This time is already in your list.', 'error');
+    } else if (dateArray.length &gt;= 2) {
+        // Optional: Limit selection to exactly 2 dates as per your requirement
+        g_form.showFieldMsg('preferred_appointment_date', 'You can only select up to 2 dates.', 'error');
+    } else {
+        // 5. Add the new date to our collection
+        dateArray.push(newValue);
+
+        // 6. Update the display field with the full list
+        g_form.setValue(displayField, dateArray.join(', '));
+
+        // 7. Clear the picker so they can pick a second date immediately
+        g_form.clearValue('preferred_appointment_date');
+    }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;HabeebSolalu&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-04-20 20:01:17&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;df25253293dc8f50d5303f6efaba101d&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;Preferred appointment date Script &lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1"&gt;273625da9380c310d5303f6efaba10c5&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Auto ServiceHub 2.1"&gt;273625da9380c310d5303f6efaba10c5&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_df25253293dc8f50d5303f6efaba101d&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;HabeebSolalu&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-21 12:41:41&lt;/sys_updated_on&gt;&lt;table&gt;x_1974733_auto_s_1_booking_request&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>289526872</payload_hash>
+        <record_name>Preferred appointment date Script </record_name>
+        <reverted_from/>
+        <source>a33625da9380c310d5303f6efaba10cc</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-21 12:41:41</sys_created_on>
+        <sys_id>06fb8dc393d80390d5303f6efaba10fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19db00f88910000001</sys_recorded_at>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-21 12:41:41</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>c2fb8dc34bd80390cad5032fe7c388fd</update_guid>
+        <update_guid_history>c2fb8dc34bd80390cad5032fe7c388fd:289526872,49fa8143cad8039099c2f3499e9c9bb7:694874849,c8a98d034bd80390051a15f5946a0daa:807427596,3ee605cb689803907394bba80c8afc5d:-1824044872,b7f66136e1dc8f50df6cdbf90500c40a:-1060782004</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-21 16:01:06</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>049d658b0efb4b3c83ab60e37ce53390</sys_id>
+        <sys_metadata>df25253293dc8f50d5303f6efaba101d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Preferred appointment date Script </sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_parent display_value="Booking Requests">7b92f1d29304c310d5303f6efaba1039</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_scope_delete display_value="">271371ac8e0c4db4856dfd895c2f7604</sys_scope_delete>
+        <sys_update_name>sys_script_client_df25253293dc8f50d5303f6efaba101d</sys_update_name>
+        <sys_update_version display_value="sys_script_client_df25253293dc8f50d5303f6efaba101d">06fb8dc393d80390d5303f6efaba10fe</sys_update_version>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-21 16:01:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

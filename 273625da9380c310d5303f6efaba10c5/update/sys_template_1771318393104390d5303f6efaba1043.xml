@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_template">
+    <sys_template action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <global>false</global>
+        <group/>
+        <groups/>
+        <link_element/>
+        <name>Workshop Locations &amp; Hours</name>
+        <next/>
+        <next_child/>
+        <roles/>
+        <short_description>Workshop Locations &amp; Hours</short_description>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>sys_template</sys_class_name>
+        <sys_created_by>LamaHamoud</sys_created_by>
+        <sys_created_on>2026-04-21 15:25:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1771318393104390d5303f6efaba1043</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workshop Locations &amp; Hours</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_template_1771318393104390d5303f6efaba1043</sys_update_name>
+        <sys_updated_by>LamaHamoud</sys_updated_by>
+        <sys_updated_on>2026-04-21 15:25:55</sys_updated_on>
+        <table>kb_knowledge</table>
+        <template>text=&lt;h1 data-end="998" data-start="963" data-section-id="1o8dpac"&gt;&lt;span role="text"&gt; Workshop Locations &amp;amp; Hours&lt;/span&gt;&lt;/h1&gt;
+&lt;h2 data-end="1019" data-start="1000" data-section-id="7ki5uh"&gt;&lt;span role="text"&gt;Article Type&lt;/span&gt;&lt;/h2&gt;
+&lt;p data-end="1042" data-start="1020"&gt;Knowledge Base Article&lt;/p&gt;
+&lt;h2 data-end="1059" data-start="1044" data-section-id="7wvkwl"&gt;&lt;span role="text"&gt;Category&lt;/span&gt;&lt;/h2&gt;
+&lt;p data-end="1077" data-start="1060"&gt;Contact &amp;amp; Support&lt;/p&gt;
+&lt;h2 data-end="1094" data-start="1079" data-section-id="1og5t7q"&gt;&lt;span role="text"&gt;Overview&lt;/span&gt;&lt;/h2&gt;
+&lt;p data-end="1223" data-start="1095"&gt;This article provides information about approved workshop locations where vehicle maintenance and repair services are performed.&lt;/p&gt;
+&lt;h2 data-end="1250" data-start="1225" data-section-id="1oeory"&gt;&lt;span role="text"&gt;Workshop Locations&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1394" data-start="1251"&gt;
+&lt;li data-end="1286" data-start="1251" data-section-id="osq7xg"&gt;Main Workshop: [City / Address]&lt;/li&gt;
+&lt;li data-end="1327" data-start="1287" data-section-id="d0sjat"&gt;Secondary Workshop: [City / Address]&lt;/li&gt;
+&lt;li data-end="1394" data-start="1328" data-section-id="1hijrfq"&gt;Vendor Partner Workshops (available on request via Service Desk)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 data-end="1418" data-start="1396" data-section-id="ncah57"&gt;&lt;span role="text"&gt;Operating Hours&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1500" data-start="1419"&gt;
+&lt;li data-end="1453" data-start="1419" data-section-id="1qw0ygd"&gt;Monday &amp;ndash; Friday: 08:00 &amp;ndash; 17:00&lt;/li&gt;
+&lt;li data-end="1481" data-start="1454" data-section-id="1mya08n"&gt;Saturday: 09:00 &amp;ndash; 13:00&lt;/li&gt;
+&lt;li data-end="1500" data-start="1482" data-section-id="14lh1ec"&gt;Sunday: Closed&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 data-end="1527" data-start="1502" data-section-id="1kn6n0y"&gt;&lt;span role="text"&gt;Services Available&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1639" data-start="1528"&gt;
+&lt;li data-end="1550" data-start="1528" data-section-id="1xrki1l"&gt;Oil change service&lt;/li&gt;
+&lt;li data-end="1571" data-start="1551" data-section-id="wrke5o"&gt;Tyre replacement&lt;/li&gt;
+&lt;li data-end="1592" data-start="1572" data-section-id="1qmjd8p"&gt;Brake inspection&lt;/li&gt;
+&lt;li data-end="1612" data-start="1593" data-section-id="7fhrtc"&gt;General repairs&lt;/li&gt;
+&lt;li data-end="1639" data-start="1613" data-section-id="1l3cypt"&gt;Preventive maintenance&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 data-end="1663" data-start="1641" data-section-id="19tehgn"&gt;&lt;span role="text"&gt;Booking Process&lt;/span&gt;&lt;/h2&gt;
+&lt;ol style="list-style-position: inside;" data-end="1820" data-start="1664"&gt;
+&lt;li data-end="1706" data-start="1664" data-section-id="1bwxf3b"&gt;Raise a request via ServiceNow Portal&lt;/li&gt;
+&lt;li data-end="1735" data-start="1707" data-section-id="tkns05"&gt;Select required service&lt;/li&gt;
+&lt;li data-end="1775" data-start="1736" data-section-id="daxym0"&gt;Choose preferred workshop location&lt;/li&gt;
+&lt;li data-end="1820" data-start="1776" data-section-id="1r11xrm"&gt;Wait for confirmation from Service Desk&lt;/li&gt;
+&lt;/ol&gt;^EQ</template>
+        <user display_value="Lama Hamoud">e054bbf693c40310d5303f6efaba10ae</user>
+        <view/>
+    </sys_template>
+</record_update>

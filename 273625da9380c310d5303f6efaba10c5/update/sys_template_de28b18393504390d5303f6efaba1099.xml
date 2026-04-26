@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_template">
+    <sys_template action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <global>true</global>
+        <group/>
+        <groups/>
+        <link_element/>
+        <name>Compliance &amp; Policies – Overview</name>
+        <next/>
+        <next_child/>
+        <roles/>
+        <short_description>Compliance &amp; Policies – Overview</short_description>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>sys_template</sys_class_name>
+        <sys_created_by>LamaHamoud</sys_created_by>
+        <sys_created_on>2026-04-21 15:55:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>de28b18393504390d5303f6efaba1099</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Compliance &amp; Policies – Overview</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_template_de28b18393504390d5303f6efaba1099</sys_update_name>
+        <sys_updated_by>LamaHamoud</sys_updated_by>
+        <sys_updated_on>2026-04-21 15:55:11</sys_updated_on>
+        <table>kb_knowledge</table>
+        <template>text=&lt;h2 data-end="244" data-start="229" data-section-id="1og5t7q"&gt;&lt;span role="text"&gt;Overview&lt;/span&gt;&lt;/h2&gt;
+&lt;p data-end="524" data-start="245"&gt;This article provides an overview of the organization&amp;rsquo;s compliance and policy framework related to vehicle and fleet operations. It defines the rules, responsibilities, and standards that must be followed to ensure safe, legal, and efficient use of company vehicles and services.&lt;/p&gt;
+&lt;hr data-end="529" data-start="526"&gt;
+&lt;h2 data-end="545" data-start="531" data-section-id="1ei9rx7"&gt;&lt;span role="text"&gt;Purpose&lt;/span&gt;&lt;/h2&gt;
+&lt;p data-end="589" data-start="546"&gt;The purpose of this policy framework is to:&lt;/p&gt;
+&lt;ul style="list-style-position: inside;" data-end="843" data-start="590"&gt;
+&lt;li data-end="635" data-start="590" data-section-id="mb5a6p"&gt;Ensure safe and responsible vehicle usage&lt;/li&gt;
+&lt;li data-end="698" data-start="636" data-section-id="1t3uqhe"&gt;Maintain compliance with legal and regulatory requirements&lt;/li&gt;
+&lt;li data-end="749" data-start="699" data-section-id="17ukckw"&gt;Standardize maintenance and service procedures&lt;/li&gt;
+&lt;li data-end="792" data-start="750" data-section-id="1di80a6"&gt;Reduce operational risks and incidents&lt;/li&gt;
+&lt;li data-end="843" data-start="793" data-section-id="t21p6q"&gt;Ensure proper documentation and accountability&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="848" data-start="845"&gt;
+&lt;h2 data-end="862" data-start="850" data-section-id="1gdbp2n"&gt;&lt;span role="text"&gt;Scope&lt;/span&gt;&lt;/h2&gt;
+&lt;p data-end="886" data-start="863"&gt;This policy applies to:&lt;/p&gt;
+&lt;ul style="list-style-position: inside;" data-end="1056" data-start="887"&gt;
+&lt;li data-end="936" data-start="887" data-section-id="1r1fmsx"&gt;All employees using company or fleet vehicles&lt;/li&gt;
+&lt;li data-end="968" data-start="937" data-section-id="zz843n"&gt;Drivers and fleet operators&lt;/li&gt;
+&lt;li data-end="1007" data-start="969" data-section-id="13da8tw"&gt;Service Desk and maintenance teams&lt;/li&gt;
+&lt;li data-end="1056" data-start="1008" data-section-id="1ybgt45"&gt;External vendors performing vehicle services&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1061" data-start="1058"&gt;
+&lt;h2 data-end="1086" data-start="1063" data-section-id="1vde5sm"&gt;&lt;span role="text"&gt;Key Policy Areas&lt;/span&gt;&lt;/h2&gt;
+&lt;h3 data-end="1121" data-start="1088" data-section-id="19xmwzg"&gt;&lt;span role="text"&gt;1. Operational Compliance&lt;/span&gt;&lt;/h3&gt;
+&lt;ul style="list-style-position: inside;" data-end="1289" data-start="1122"&gt;
+&lt;li data-end="1185" data-start="1122" data-section-id="1pbnof3"&gt;Vehicles must only be used for authorized business purposes&lt;/li&gt;
+&lt;li data-end="1231" data-start="1186" data-section-id="1op99ut"&gt;Drivers must have a valid driving license&lt;/li&gt;
+&lt;li data-end="1289" data-start="1232" data-section-id="1cgbflx"&gt;Unauthorized usage of vehicles is strictly prohibited&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1294" data-start="1291"&gt;
+&lt;h3 data-end="1324" data-start="1296" data-section-id="wszaz"&gt;&lt;span role="text"&gt;2. Safety Compliance&lt;/span&gt;&lt;/h3&gt;
+&lt;ul style="list-style-position: inside;" data-end="1516" data-start="1325"&gt;
+&lt;li data-end="1365" data-start="1325" data-section-id="1bfmhjd"&gt;Seat belts must be worn at all times&lt;/li&gt;
+&lt;li data-end="1406" data-start="1366" data-section-id="no6oe0"&gt;Unsafe vehicles must not be operated&lt;/li&gt;
+&lt;li data-end="1453" data-start="1407" data-section-id="z42x4q"&gt;All accidents must be reported immediately&lt;/li&gt;
+&lt;li data-end="1516" data-start="1454" data-section-id="b5lwjy"&gt;Emergency support must be contacted in critical situations&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1521" data-start="1518"&gt;
+&lt;h3 data-end="1556" data-start="1523" data-section-id="14lt4kb"&gt;&lt;span role="text"&gt;3. Maintenance Compliance&lt;/span&gt;&lt;/h3&gt;
+&lt;ul style="list-style-position: inside;" data-end="1763" data-start="1557"&gt;
+&lt;li data-end="1611" data-start="1557" data-section-id="2h0gzt"&gt;Regular maintenance must be completed as scheduled&lt;/li&gt;
+&lt;li data-end="1666" data-start="1612" data-section-id="1b2xdys"&gt;Only approved workshops and vendors should be used&lt;/li&gt;
+&lt;li data-end="1722" data-start="1667" data-section-id="1c9c3hl"&gt;All service activities must be logged in ServiceNow&lt;/li&gt;
+&lt;li data-end="1763" data-start="1723" data-section-id="1wjy41t"&gt;Unauthorized repairs are not allowed&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1768" data-start="1765"&gt;
+&lt;h3 data-end="1802" data-start="1770" data-section-id="15l908p"&gt;&lt;span role="text"&gt;4. Regulatory Compliance&lt;/span&gt;&lt;/h3&gt;
+&lt;ul style="list-style-position: inside;" data-end="1965" data-start="1803"&gt;
+&lt;li data-end="1854" data-start="1803" data-section-id="1l7jldy"&gt;All operations must follow local transport laws&lt;/li&gt;
+&lt;li data-end="1907" data-start="1855" data-section-id="1nr0yl9"&gt;Vehicles may be subject to inspection and audits&lt;/li&gt;
+&lt;li data-end="1965" data-start="1908" data-section-id="1xzpuoi"&gt;Environmental and emission standards must be followed&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1970" data-start="1967"&gt;
+&lt;h3 data-end="2009" data-start="1972" data-section-id="1san23w"&gt;&lt;span role="text"&gt;5. Service Request Compliance&lt;/span&gt;&lt;/h3&gt;
+&lt;ul style="list-style-position: inside;" data-end="2192" data-start="2010"&gt;
+&lt;li data-end="2068" data-start="2010" data-section-id="gwf0pi"&gt;All service requests must be raised through ServiceNow&lt;/li&gt;
+&lt;li data-end="2131" data-start="2069" data-section-id="1e6tuul"&gt;Emergency requests must be clearly marked as high priority&lt;/li&gt;
+&lt;li data-end="2192" data-start="2132" data-section-id="15x23jz"&gt;Required approvals must be obtained before major repairs&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="2197" data-start="2194"&gt;
+&lt;h2 data-end="2220" data-start="2199" data-section-id="as3igq"&gt;&lt;span role="text"&gt;Non-Compliance&lt;/span&gt;&lt;/h2&gt;
+&lt;p data-end="2268" data-start="2221"&gt;Failure to follow these policies may result in:&lt;/p&gt;
+&lt;ul style="list-style-position: inside;" data-end="2428" data-start="2269"&gt;
+&lt;li data-end="2311" data-start="2269" data-section-id="e5g5u9"&gt;Delay or rejection of service requests&lt;/li&gt;
+&lt;li data-end="2341" data-start="2312" data-section-id="1nuc6q1"&gt;Restricted vehicle access&lt;/li&gt;
+&lt;li data-end="2387" data-start="2342" data-section-id="1xzbhj5"&gt;Disciplinary action as per company policy&lt;/li&gt;
+&lt;li data-end="2428" data-start="2388" data-section-id="1hayiip"&gt;Audit or compliance reporting issues&lt;/li&gt;
+&lt;/ul&gt;^EQ</template>
+        <user display_value="Lama Hamoud">e054bbf693c40310d5303f6efaba10ae</user>
+        <view/>
+    </sys_template>
+</record_update>

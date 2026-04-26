@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_template">
+    <sys_template action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <global>true</global>
+        <group/>
+        <groups/>
+        <link_element/>
+        <name>Contact Information</name>
+        <next/>
+        <next_child/>
+        <roles/>
+        <short_description>Contact Information</short_description>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>sys_template</sys_class_name>
+        <sys_created_by>LamaHamoud</sys_created_by>
+        <sys_created_on>2026-04-21 15:23:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>eaf0f50393104390d5303f6efaba10cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Contact Information</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_template_eaf0f50393104390d5303f6efaba10cc</sys_update_name>
+        <sys_updated_by>LamaHamoud</sys_updated_by>
+        <sys_updated_on>2026-04-21 15:23:54</sys_updated_on>
+        <table>kb_knowledge</table>
+        <template>text=&lt;h2 data-end="292" data-start="277" data-section-id="1og5t7q"&gt;&lt;span role="text"&gt;Overview&lt;/span&gt;&lt;/h2&gt;
+&lt;p data-end="496" data-start="293"&gt;This article provides contact details for the Service Desk. Users should use these contacts for general support, service requests, and incident reporting related to vehicle services and fleet operations.&lt;/p&gt;
+&lt;h2 data-end="524" data-start="498" data-section-id="1s0pidl"&gt;&lt;span role="text"&gt;Contact Information&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="686" data-start="525"&gt;
+&lt;li data-end="568" data-start="525" data-section-id="16shf15"&gt;Service Desk Phone: +XX XXX XXX XXX&lt;/li&gt;
+&lt;li data-end="620" data-start="569" data-section-id="1l73dfa"&gt;Service Desk Email: &lt;a rel="noopener" data-end="618" data-start="595"&gt;servicedesk@company.com&lt;/a&gt;&lt;/li&gt;
+&lt;li data-end="686" data-start="621" data-section-id="16uum51"&gt;ServiceNow Portal: Submit requests via the Service Portal&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 data-end="710" data-start="688" data-section-id="ncah57"&gt;&lt;span role="text"&gt;Operating Hours&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="790" data-start="711"&gt;
+&lt;li data-end="746" data-start="711" data-section-id="1j6k5oq"&gt;Monday to Friday: 08:00 &amp;ndash; 18:00&lt;/li&gt;
+&lt;li data-end="790" data-start="747" data-section-id="yggkdi"&gt;Weekend: Limited support (emergency only)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 data-end="814" data-start="792" data-section-id="fthiui"&gt;&lt;span role="text"&gt;When to Contact&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="956" data-start="815"&gt;
+&lt;li data-end="851" data-start="815" data-section-id="weqm41"&gt;Submit or track service requests&lt;/li&gt;
+&lt;li data-end="891" data-start="852" data-section-id="1wbjafz"&gt;Report non-emergency vehicle issues&lt;/li&gt;
+&lt;li data-end="926" data-start="892" data-section-id="16n0x3r"&gt;Request maintenance or repairs&lt;/li&gt;
+&lt;li data-end="956" data-start="927" data-section-id="pkvqly"&gt;General support inquiries&lt;/li&gt;
+&lt;/ul&gt;^EQ</template>
+        <user display_value="Lama Hamoud">e054bbf693c40310d5303f6efaba10ae</user>
+        <view/>
+    </sys_template>
+</record_update>

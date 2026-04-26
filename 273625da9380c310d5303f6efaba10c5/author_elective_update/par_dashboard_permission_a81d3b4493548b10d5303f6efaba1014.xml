@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="DELETE">
+        <can_read>true</can_read>
+        <can_share>true</can_share>
+        <can_write>true</can_write>
+        <dashboard display_value="Auto ServiceHub - Workshop Manager Dashboard">e01d7b0493548b10d5303f6efaba100d</dashboard>
+        <group/>
+        <owner>true</owner>
+        <role/>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-12 17:53:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a81d3b4493548b10d5303f6efaba1014</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>e01d7b0493548b10d5303f6efaba100d</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Auto ServiceHub 2" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>par_dashboard_permission_a81d3b4493548b10d5303f6efaba1014</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-12 17:53:40</sys_updated_on>
+        <user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user>
+    </par_dashboard_permission>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</application>
+        <file_path/>
+        <instance_id>4e8772cb93d82e10d9f6ddd548373c91</instance_id>
+        <instance_name>dev303711</instance_name>
+        <name>par_dashboard_permission_a81d3b4493548b10d5303f6efaba1014</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission"><par_dashboard_permission action="INSERT_OR_UPDATE"><can_read>true</can_read><can_share>true</can_share><can_write>true</can_write><dashboard display_value="Auto ServiceHub - Workshop Manager Dashboard">e01d7b0493548b10d5303f6efaba100d</dashboard><group/><owner>true</owner><role/><sys_class_name>par_dashboard_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-12 17:53:40</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>a81d3b4493548b10d5303f6efaba1014</sys_id><sys_mod_count>0</sys_mod_count><sys_name>e01d7b0493548b10d5303f6efaba100d</sys_name><sys_overrides/><sys_package display_value="Auto ServiceHub 2" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package><sys_policy/><sys_scope display_value="Auto ServiceHub 2">273625da9380c310d5303f6efaba10c5</sys_scope><sys_update_name>par_dashboard_permission_a81d3b4493548b10d5303f6efaba1014</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-12 17:53:40</sys_updated_on><user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user></par_dashboard_permission></record_update>]]></payload>
+        <payload_hash>-1828295967</payload_hash>
+        <record_name>e01d7b0493548b10d5303f6efaba100d</record_name>
+        <reverted_from/>
+        <source>a33625da9380c310d5303f6efaba10cc</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-12 17:53:40</sys_created_on>
+        <sys_id>e41d3b4493548b10d5303f6efaba101a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d82d3f0080000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-12 17:53:40</sys_updated_on>
+        <type>PAR Dashboard Permission</type>
+        <update_guid>641d3b44e0548b1000a35807236a8c19</update_guid>
+        <update_guid_history>641d3b44e0548b1000a35807236a8c19:-1828295967</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">6462b01c93d88b10d5303f6efaba1080</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-12 21:46:36</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_permission">par_dashboard_permission</sys_db_object>
+        <sys_id>2af17537a08a4ff0a1a1afcfc829b100</sys_id>
+        <sys_metadata>a81d3b4493548b10d5303f6efaba1014</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>e01d7b0493548b10d5303f6efaba100d</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_scope_delete display_value="">271371ac8e0c4db4856dfd895c2f7604</sys_scope_delete>
+        <sys_update_name>par_dashboard_permission_a81d3b4493548b10d5303f6efaba1014</sys_update_name>
+        <sys_update_version display_value="par_dashboard_permission_a81d3b4493548b10d5303f6efaba1014">e41d3b4493548b10d5303f6efaba101a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-12 21:46:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_template">
+    <sys_template action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <global>true</global>
+        <group/>
+        <groups/>
+        <link_element/>
+        <name>Emergency Help – Vehicle Support</name>
+        <next/>
+        <next_child/>
+        <roles/>
+        <short_description>Emergency Help – Vehicle Support</short_description>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>sys_template</sys_class_name>
+        <sys_created_by>LamaHamoud</sys_created_by>
+        <sys_created_on>2026-04-21 15:30:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7c72350793104390d5303f6efaba107d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Emergency Help – Vehicle Support</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_template_7c72350793104390d5303f6efaba107d</sys_update_name>
+        <sys_updated_by>LamaHamoud</sys_updated_by>
+        <sys_updated_on>2026-04-21 15:30:11</sys_updated_on>
+        <table>kb_knowledge</table>
+        <template>direct=false^text=&lt;h2 data-end="266" data-start="251" data-section-id="1og5t7q"&gt;&lt;span role="text"&gt;Overview&lt;/span&gt;&lt;/h2&gt;
+&lt;p data-end="539" data-start="267"&gt;This article explains how to request emergency help for vehicles that are unsafe to drive or experiencing critical breakdowns. Emergency support is available for urgent situations that require immediate assistance to ensure user safety and minimize operational disruption.&lt;/p&gt;
+&lt;hr data-end="544" data-start="541"&gt;
+&lt;h2 data-end="585" data-start="546" data-section-id="1eb7uhy"&gt;&lt;span role="text"&gt;What is Considered an Emergency?&lt;/span&gt;&lt;/h2&gt;
+&lt;p data-end="650" data-start="586"&gt;You should request emergency help if any of the following occur:&lt;/p&gt;
+&lt;ul style="list-style-position: inside;" data-end="888" data-start="652"&gt;
+&lt;li data-end="685" data-start="652" data-section-id="178nn0d"&gt;Vehicle breakdown on the road&lt;/li&gt;
+&lt;li data-end="728" data-start="686" data-section-id="ojipw"&gt;Flat tyre in unsafe or remote location&lt;/li&gt;
+&lt;li data-end="768" data-start="729" data-section-id="1gkxat0"&gt;Brake failure or major safety issue&lt;/li&gt;
+&lt;li data-end="811" data-start="769" data-section-id="1xyu3yc"&gt;Engine overheating or complete failure&lt;/li&gt;
+&lt;li data-end="837" data-start="812" data-section-id="s0b1w8"&gt;Accident or collision&lt;/li&gt;
+&lt;li data-end="888" data-start="838" data-section-id="on8abn"&gt;Vehicle unable to start in critical situations&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="893" data-start="890"&gt;
+&lt;h2 data-end="931" data-start="895" data-section-id="1xhnzon"&gt;&lt;span role="text"&gt;How to Request Emergency Help&lt;/span&gt;&lt;/h2&gt;
+&lt;h3 data-end="968" data-start="933" data-section-id="b16bdm"&gt;&lt;span role="text"&gt;Option 1: Emergency Hotline&lt;/span&gt;&lt;/h3&gt;
+&lt;ul style="list-style-position: inside;" data-end="1044" data-start="969"&gt;
+&lt;li data-end="1008" data-start="969" data-section-id="64clwr"&gt;Call: [Insert Emergency Number]&lt;/li&gt;
+&lt;li data-end="1044" data-start="1009" data-section-id="xbw9sc"&gt;Available 24/7 for urgent cases&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1049" data-start="1046"&gt;
+&lt;h3 data-end="1102" data-start="1051" data-section-id="h4cca"&gt;&lt;span role="text"&gt;Option 2: ServiceNow Portal (If Accessible)&lt;/span&gt;&lt;/h3&gt;
+&lt;ol style="list-style-position: inside;" data-end="1312" data-start="1103"&gt;
+&lt;li data-end="1136" data-start="1103" data-section-id="11xmrxu"&gt;Log in to the Service Portal&lt;/li&gt;
+&lt;li data-end="1171" data-start="1137" data-section-id="1emo6d3"&gt;Select &amp;ldquo;Report Emergency&amp;rdquo;&lt;/li&gt;
+&lt;li data-end="1312" data-start="1172" data-section-id="1opxkb"&gt;Provide:
+&lt;ul style="list-style-position: inside;" data-end="1312" data-start="1187"&gt;
+&lt;li data-end="1223" data-start="1187" data-section-id="1omuzr4"&gt;Vehicle ID / Registration number&lt;/li&gt;
+&lt;li data-end="1263" data-start="1227" data-section-id="1iuctwp"&gt;Exact location (GPS if possible)&lt;/li&gt;
+&lt;li data-end="1290" data-start="1267" data-section-id="nldzso"&gt;Nature of the issue&lt;/li&gt;
+&lt;li data-end="1312" data-start="1294" data-section-id="14j3yob"&gt;Contact number&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;hr data-end="1317" data-start="1314"&gt;
+&lt;h3 data-end="1372" data-start="1319" data-section-id="k15ppm"&gt;&lt;span role="text"&gt;Option 3: Roadside Assistance (If Applicable)&lt;/span&gt;&lt;/h3&gt;
+&lt;ul style="list-style-position: inside;" data-end="1481" data-start="1373"&gt;
+&lt;li data-end="1437" data-start="1373" data-section-id="w6b67s"&gt;Contact approved roadside assistance vendor via Service Desk&lt;/li&gt;
+&lt;li data-end="1481" data-start="1438" data-section-id="11o599"&gt;Provide ticket number if already raised&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1486" data-start="1483"&gt;
+&lt;h2 data-end="1508" data-start="1488" data-section-id="13mpkb7"&gt;&lt;span role="text"&gt;Response Time&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1660" data-start="1509"&gt;
+&lt;li data-end="1556" data-start="1509" data-section-id="nrhy3x"&gt;Emergency cases are prioritized immediately&lt;/li&gt;
+&lt;li data-end="1660" data-start="1557" data-section-id="jmy8ed"&gt;Response typically initiated within 30&amp;ndash;60 minutes, depending on location and traffic conditions&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1665" data-start="1662"&gt;
+&lt;h2 data-end="1696" data-start="1667" data-section-id="s59go8"&gt;&lt;span role="text"&gt;Important Instructions&lt;/span&gt;&lt;/h2&gt;
+&lt;ul style="list-style-position: inside;" data-end="1899" data-start="1697"&gt;
+&lt;li data-end="1753" data-start="1697" data-section-id="1n0uznk"&gt;Do not continue driving if the vehicle is unsafe&lt;/li&gt;
+&lt;li data-end="1793" data-start="1754" data-section-id="16qttp"&gt;Move to a safe location if possible&lt;/li&gt;
+&lt;li data-end="1849" data-start="1794" data-section-id="lx9lvt"&gt;Turn on hazard lights in case of roadside breakdown&lt;/li&gt;
+&lt;li data-end="1899" data-start="1850" data-section-id="1fvm90p"&gt;Stay reachable for support team communication&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr data-end="1904" data-start="1901"&gt;^EQ</template>
+        <user display_value="Lama Hamoud">e054bbf693c40310d5303f6efaba10ae</user>
+        <view/>
+    </sys_template>
+</record_update>

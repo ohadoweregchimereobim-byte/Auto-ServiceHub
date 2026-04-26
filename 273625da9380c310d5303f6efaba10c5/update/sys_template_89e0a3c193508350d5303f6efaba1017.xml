@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_template">
+    <sys_template action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <global>true</global>
+        <group/>
+        <groups/>
+        <link_element/>
+        <name>TEMPLATE8</name>
+        <next/>
+        <next_child/>
+        <roles/>
+        <short_description>What Services Do We Offer</short_description>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>sys_template</sys_class_name>
+        <sys_created_by>LamaHamoud</sys_created_by>
+        <sys_created_on>2026-04-15 18:25:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>89e0a3c193508350d5303f6efaba1017</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>TEMPLATE8</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_template_89e0a3c193508350d5303f6efaba1017</sys_update_name>
+        <sys_updated_by>LamaHamoud</sys_updated_by>
+        <sys_updated_on>2026-04-15 18:25:32</sys_updated_on>
+        <table>kb_knowledge</table>
+        <template>text=&lt;h1 data-end="1104" data-start="1071" data-section-id="flzovk"&gt;Category: Services &amp;amp; Repairs&lt;/h1&gt;
+&lt;h2 data-end="1149" data-start="1106" data-section-id="1tjxx2q"&gt;📝 Article 3: What Services Do We Offer?&lt;/h2&gt;
+&lt;p data-end="1217" data-start="1150"&gt;Short Description:&lt;br data-end="1175" data-start="1172"&gt;Overview of available automotive services.&lt;/p&gt;
+&lt;p data-end="1292" data-start="1219"&gt;Content:&lt;br data-end="1234" data-start="1231"&gt;AutoServiceHub offers a wide range of services, including:&lt;/p&gt;
+&lt;ul style="list-style-position: inside;" data-end="1402" data-start="1294"&gt;
+&lt;li data-end="1308" data-start="1294" data-section-id="rkrz8k"&gt;Oil Change&lt;/li&gt;
+&lt;li data-end="1326" data-start="1309" data-section-id="spp7oq"&gt;Brake Service&lt;/li&gt;
+&lt;li data-end="1347" data-start="1327" data-section-id="w4zzdo"&gt;Tire Replacement&lt;/li&gt;
+&lt;li data-end="1379" data-start="1348" data-section-id="1debvkr"&gt;Battery Check &amp;amp; Replacement&lt;/li&gt;
+&lt;li data-end="1402" data-start="1380" data-section-id="8qwhv6"&gt;Engine Diagnostics&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p data-end="1468" data-start="1404"&gt;Select the service that matches your vehicle needs when booking.&lt;/p&gt;^EQ</template>
+        <user display_value="Lama Hamoud">e054bbf693c40310d5303f6efaba10ae</user>
+        <view/>
+    </sys_template>
+</record_update>

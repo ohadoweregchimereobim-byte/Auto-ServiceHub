@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="DELETE">
+        <sc_cat_item display_value="Auto ServiceHub Catalog">d0777b0393c48310d5303f6efaba108c</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>LamaHamoud</sys_created_by>
+        <sys_created_on>2026-04-09 15:13:40</sys_created_on>
+        <sys_id>afab778b93c48310d5303f6efaba10dc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Auto ServiceHub Catalog</sys_name>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_afab778b93c48310d5303f6efaba10dc</sys_update_name>
+        <sys_updated_by>LamaHamoud</sys_updated_by>
+        <sys_updated_on>2026-04-09 15:13:40</sys_updated_on>
+    </sc_cat_item_catalog>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</application>
+        <file_path/>
+        <instance_id>4e8772cb93d82e10d9f6ddd548373c91</instance_id>
+        <instance_name>dev303711</instance_name>
+        <name>sc_cat_item_catalog_afab778b93c48310d5303f6efaba10dc</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog"><sc_cat_item_catalog action="INSERT_OR_UPDATE"><sc_cat_item display_value="Auto ServiceHub Catalog">d0777b0393c48310d5303f6efaba108c</sc_cat_item><sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog><sys_class_name>sc_cat_item_catalog</sys_class_name><sys_created_by>LamaHamoud</sys_created_by><sys_created_on>2026-04-09 15:13:40</sys_created_on><sys_id>afab778b93c48310d5303f6efaba10dc</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Service Catalog.Auto ServiceHub Catalog</sys_name><sys_package/><sys_policy/><sys_scope display_value="Auto ServiceHub 2">273625da9380c310d5303f6efaba10c5</sys_scope><sys_update_name>sc_cat_item_catalog_afab778b93c48310d5303f6efaba10dc</sys_update_name><sys_updated_by>LamaHamoud</sys_updated_by><sys_updated_on>2026-04-09 15:13:40</sys_updated_on></sc_cat_item_catalog></record_update>]]></payload>
+        <payload_hash>-828628048</payload_hash>
+        <record_name>Service Catalog.Auto ServiceHub Catalog</record_name>
+        <reverted_from/>
+        <source>1ebb3b8b93c48310d5303f6efaba10d7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>LamaHamoud</sys_created_by>
+        <sys_created_on>2026-04-09 15:13:52</sys_created_on>
+        <sys_id>a2bb7b8b93c48310d5303f6efaba1006</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d72ce8ef90000001</sys_recorded_at>
+        <sys_updated_by>LamaHamoud</sys_updated_by>
+        <sys_updated_on>2026-04-09 15:13:52</sys_updated_on>
+        <type>Catalog Items Catalog</type>
+        <update_guid>aebb7b8bcbc48310100d8f74a457ee04</update_guid>
+        <update_guid_history>aebb7b8bcbc48310100d8f74a457ee04:-828628048,62bb3b8b1ac4831030a29c7aa261e7ef:1758557416</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Service Catalog.Auto ServiceHub Catalog">3240eeb59318c750d5303f6efaba10f2</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>LamaHamoud</sys_created_by>
+        <sys_created_on>2026-04-17 21:37:41</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_catalog">sc_cat_item_catalog</sys_db_object>
+        <sys_id>288a4c58fc044e3a92516002f9800309</sys_id>
+        <sys_metadata>afab778b93c48310d5303f6efaba10dc</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Auto ServiceHub Catalog</sys_name>
+        <sys_package/>
+        <sys_parent display_value="">d0777b0393c48310d5303f6efaba108c</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_scope_delete display_value="">271371ac8e0c4db4856dfd895c2f7604</sys_scope_delete>
+        <sys_update_name>sc_cat_item_catalog_afab778b93c48310d5303f6efaba10dc</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_catalog_afab778b93c48310d5303f6efaba10dc">a2bb7b8b93c48310d5303f6efaba1006</sys_update_version>
+        <sys_updated_by>LamaHamoud</sys_updated_by>
+        <sys_updated_on>2026-04-17 21:37:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

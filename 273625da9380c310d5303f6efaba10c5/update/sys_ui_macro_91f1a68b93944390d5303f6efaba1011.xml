@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_macro">
+    <sys_ui_macro action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category>general</category>
+        <description/>
+        <media_type/>
+        <name>customer_multidate_selector </name>
+        <scoped_name>x_1974733_auto_s_1_customer_multidate_selector </scoped_name>
+        <sys_class_name>sys_ui_macro</sys_class_name>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-21 19:06:25</sys_created_on>
+        <sys_id>91f1a68b93944390d5303f6efaba1011</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>customer_multidate_selector </sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_ui_macro_91f1a68b93944390d5303f6efaba1011</sys_update_name>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-21 19:10:58</sys_updated_on>
+        <xml>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&#13;
+&lt;unload unload_date="2025-07-18 12:15:27"&gt;&#13;
+    &lt;sys_ui_macro action="INSERT_OR_UPDATE"&gt;&#13;
+        &lt;active&gt;true&lt;/active&gt;&#13;
+        &lt;category&gt;general&lt;/category&gt;&#13;
+        &lt;description /&gt;&#13;
+        &lt;media_type /&gt;&#13;
+        &lt;name&gt;FJ ML MultiDate Selector Macro&lt;/name&gt;&#13;
+        &lt;scoped_name /&gt;&#13;
+        &lt;sys_class_name&gt;sys_ui_macro&lt;/sys_class_name&gt;&#13;
+        &lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&#13;
+        &lt;sys_created_on&gt;2025-07-16 06:13:48&lt;/sys_created_on&gt;&#13;
+        &lt;sys_id&gt;3f8f768d83f2e61096171080deaad3e3&lt;/sys_id&gt;&#13;
+        &lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&#13;
+        &lt;sys_name&gt;FJ ML MultiDate Selector Macro&lt;/sys_name&gt;&#13;
+        &lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&#13;
+        &lt;sys_policy /&gt;&#13;
+        &lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&#13;
+        &lt;sys_update_name&gt;sys_ui_macro_3f8f768d83f2e61096171080deaad3e3&lt;/sys_update_name&gt;&#13;
+        &lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&#13;
+        &lt;sys_updated_on&gt;2025-07-16 06:15:11&lt;/sys_updated_on&gt;&#13;
+        &lt;xml&gt;&#13;
+            &lt;![CDATA[&lt;?xml version="1.0" encoding="utf-8"?&gt;&#13;
+&lt;j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide"&gt;&#13;
+&#13;
+    &lt;html&gt;&#13;
+&#13;
+    &lt;head&gt;&#13;
+        &lt;style&gt;&#13;
+            body,&#13;
+            html {&#13;
+                margin: 0;&#13;
+                padding: 0;&#13;
+                height: 100%;&#13;
+                width: 100%;&#13;
+                overflow: hidden;&#13;
+            }&#13;
+&#13;
+            iframe {&#13;
+                border: none;&#13;
+                width: 100%;&#13;
+                height: 600px;&#13;
+            }&#13;
+        &lt;/style&gt;&#13;
+    &lt;/head&gt;&#13;
+&#13;
+    &lt;body&gt;&#13;
+        &lt;iframe id="fj_ml_custom_multidateselector_widget_iframe" src="/esc?id=fj_ml_custom_multidateselector_widget&amp;amp;sysparm_banner=false" frameborder="0"&gt;&lt;/iframe&gt;&#13;
+&#13;
+&#13;
+        &lt;script&gt;&#13;
+            console.info('UI Page window.parent.document');&#13;
+            console.info(window.document);&#13;
+            window.addEventListener('message', function(event) {&#13;
+                console.info('message received:');&#13;
+                console.info(event);&#13;
+&#13;
+                var data = event.data;&#13;
+                if (data) {&#13;
+                    if (data.type === 'fj_ml_custom_multidateselector_widget_submit') {&#13;
+                        if (window.g_modal) {&#13;
+							console.info('yes modal');&#13;
+                            g_modal.setPreference('selected_dates_json', data.payload);&#13;
+                            g_modal.close();&#13;
+                        }else{&#13;
+							var dates= JSON.parse(data.payload);&#13;
+&#13;
+							g_form.setValue('fj_ml_custom_multidateselector_widget_json', dates.join(','));&#13;
+&#13;
+						}&#13;
+                    }else if(data.type==='fj_ml_custom_multidateselector_widget_cancel') {&#13;
+						g_form.setValue('fj_ml_custom_multidateselector_widget_json', '');&#13;
+					}&#13;
+                }&#13;
+            });&#13;
+        &lt;/script&gt;&#13;
+    &lt;/body&gt;&#13;
+&#13;
+    &lt;/html&gt;&#13;
+&#13;
+&lt;/j:jelly&gt;]]&gt;&#13;
+        &lt;/xml&gt;&#13;
+    &lt;/sys_ui_macro&gt;&#13;
+&lt;/unload&gt;</xml>
+    </sys_ui_macro>
+</record_update>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections action="DELETE" form_id="0bfd99ec93104f10d5303f6efaba109d" sys_domain="global" table="sys_flow_cat_variable" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>HabeebSolalu</sys_created_by>
+            <sys_created_on>2026-04-13 19:35:36</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9ffdd9ec93104f10d5303f6efaba10c3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="sys_flow_cat_variable" sys_domain="global" view="Default view">1ffdd9ec93104f10d5303f6efaba10ac</sys_ui_section>
+            <sys_updated_by>HabeebSolalu</sys_updated_by>
+            <sys_updated_on>2026-04-13 19:35:36</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>HabeebSolalu</sys_created_by>
+            <sys_created_on>2026-04-13 19:35:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4ffdd9ec93104f10d5303f6efaba1011</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form>
+            <sys_ui_section caption="Question" display_value="Question" name="sys_flow_cat_variable" sys_domain="global" view="Default view">4ffd99ec93104f10d5303f6efaba10f7</sys_ui_section>
+            <sys_updated_by>HabeebSolalu</sys_updated_by>
+            <sys_updated_on>2026-04-13 19:35:35</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>HabeebSolalu</sys_created_by>
+            <sys_created_on>2026-04-13 19:35:36</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>dffdd9ec93104f10d5303f6efaba10d3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form>
+            <sys_ui_section caption="Annotation" display_value="Annotation" name="sys_flow_cat_variable" sys_domain="global" view="Default view">1bfdd9ec93104f10d5303f6efaba10c4</sys_ui_section>
+            <sys_updated_by>HabeebSolalu</sys_updated_by>
+            <sys_updated_on>2026-04-13 19:35:36</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>HabeebSolalu</sys_created_by>
+            <sys_created_on>2026-04-13 19:35:36</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>93fdd9ec93104f10d5303f6efaba10ac</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form>
+            <sys_ui_section caption="Type Specifications" display_value="Type Specifications" name="sys_flow_cat_variable" sys_domain="global" view="Default view">9ffdd9ec93104f10d5303f6efaba1041</sys_ui_section>
+            <sys_updated_by>HabeebSolalu</sys_updated_by>
+            <sys_updated_on>2026-04-13 19:35:36</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>HabeebSolalu</sys_created_by>
+            <sys_created_on>2026-04-13 19:35:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>47fdd9ec93104f10d5303f6efaba1028</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form>
+            <sys_ui_section caption="Default Value" display_value="Default Value" name="sys_flow_cat_variable" sys_domain="global" view="Default view">c7fdd9ec93104f10d5303f6efaba1012</sys_ui_section>
+            <sys_updated_by>HabeebSolalu</sys_updated_by>
+            <sys_updated_on>2026-04-13 19:35:35</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>5</position>
+            <sys_created_by>HabeebSolalu</sys_created_by>
+            <sys_created_on>2026-04-13 19:35:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d3fdd9ec93104f10d5303f6efaba1031</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form>
+            <sys_ui_section caption="Auto-populate" display_value="Auto-populate" name="sys_flow_cat_variable" sys_domain="global" view="Default view">cffdd9ec93104f10d5303f6efaba1028</sys_ui_section>
+            <sys_updated_by>HabeebSolalu</sys_updated_by>
+            <sys_updated_on>2026-04-13 19:35:35</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>6</position>
+            <sys_created_by>HabeebSolalu</sys_created_by>
+            <sys_created_on>2026-04-13 19:35:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4bfd99ec93104f10d5303f6efaba10f6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form>
+            <sys_ui_section caption="Permission" display_value="Permission" name="sys_flow_cat_variable" sys_domain="global" view="Default view">4bfd99ec93104f10d5303f6efaba10e4</sys_ui_section>
+            <sys_updated_by>HabeebSolalu</sys_updated_by>
+            <sys_updated_on>2026-04-13 19:35:35</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>7</position>
+            <sys_created_by>HabeebSolalu</sys_created_by>
+            <sys_created_on>2026-04-13 19:35:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>17fdd9ec93104f10d5303f6efaba1041</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form>
+            <sys_ui_section caption="Availability" display_value="Availability" name="sys_flow_cat_variable" sys_domain="global" view="Default view">5ffdd9ec93104f10d5303f6efaba1031</sys_ui_section>
+            <sys_updated_by>HabeebSolalu</sys_updated_by>
+            <sys_updated_on>2026-04-13 19:35:35</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>sys_flow_cat_variable</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>HabeebSolalu</sys_created_by>
+            <sys_created_on>2026-04-13 19:35:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0bfd99ec93104f10d5303f6efaba109d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sys_flow_cat_variable</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+            <sys_update_name>sys_ui_form_sections_0bfd99ec93104f10d5303f6efaba109d</sys_update_name>
+            <sys_updated_by>HabeebSolalu</sys_updated_by>
+            <sys_updated_on>2026-04-13 19:35:35</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</application>
+        <file_path/>
+        <instance_id>4e8772cb93d82e10d9f6ddd548373c91</instance_id>
+        <instance_name>dev303711</instance_name>
+        <name>sys_ui_form_sections_0bfd99ec93104f10d5303f6efaba109d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_form_sections form_id="0bfd99ec93104f10d5303f6efaba109d" sys_domain="global" table="sys_flow_cat_variable" version="3"><sys_ui_form_section action="INSERT_OR_UPDATE"><position>0</position><sys_created_by>HabeebSolalu</sys_created_by><sys_created_on>2026-04-13 19:35:36</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>9ffdd9ec93104f10d5303f6efaba10c3</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form><sys_ui_section caption="NULL" display_value="" name="sys_flow_cat_variable" sys_domain="global" view="Default view">1ffdd9ec93104f10d5303f6efaba10ac</sys_ui_section><sys_updated_by>HabeebSolalu</sys_updated_by><sys_updated_on>2026-04-13 19:35:36</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>1</position><sys_created_by>HabeebSolalu</sys_created_by><sys_created_on>2026-04-13 19:35:35</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>4ffdd9ec93104f10d5303f6efaba1011</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form><sys_ui_section caption="Question" display_value="Question" name="sys_flow_cat_variable" sys_domain="global" view="Default view">4ffd99ec93104f10d5303f6efaba10f7</sys_ui_section><sys_updated_by>HabeebSolalu</sys_updated_by><sys_updated_on>2026-04-13 19:35:35</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>2</position><sys_created_by>HabeebSolalu</sys_created_by><sys_created_on>2026-04-13 19:35:36</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>dffdd9ec93104f10d5303f6efaba10d3</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form><sys_ui_section caption="Annotation" display_value="Annotation" name="sys_flow_cat_variable" sys_domain="global" view="Default view">1bfdd9ec93104f10d5303f6efaba10c4</sys_ui_section><sys_updated_by>HabeebSolalu</sys_updated_by><sys_updated_on>2026-04-13 19:35:36</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>3</position><sys_created_by>HabeebSolalu</sys_created_by><sys_created_on>2026-04-13 19:35:36</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>93fdd9ec93104f10d5303f6efaba10ac</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form><sys_ui_section caption="Type Specifications" display_value="Type Specifications" name="sys_flow_cat_variable" sys_domain="global" view="Default view">9ffdd9ec93104f10d5303f6efaba1041</sys_ui_section><sys_updated_by>HabeebSolalu</sys_updated_by><sys_updated_on>2026-04-13 19:35:36</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>4</position><sys_created_by>HabeebSolalu</sys_created_by><sys_created_on>2026-04-13 19:35:35</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>47fdd9ec93104f10d5303f6efaba1028</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form><sys_ui_section caption="Default Value" display_value="Default Value" name="sys_flow_cat_variable" sys_domain="global" view="Default view">c7fdd9ec93104f10d5303f6efaba1012</sys_ui_section><sys_updated_by>HabeebSolalu</sys_updated_by><sys_updated_on>2026-04-13 19:35:35</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>5</position><sys_created_by>HabeebSolalu</sys_created_by><sys_created_on>2026-04-13 19:35:35</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d3fdd9ec93104f10d5303f6efaba1031</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form><sys_ui_section caption="Auto-populate" display_value="Auto-populate" name="sys_flow_cat_variable" sys_domain="global" view="Default view">cffdd9ec93104f10d5303f6efaba1028</sys_ui_section><sys_updated_by>HabeebSolalu</sys_updated_by><sys_updated_on>2026-04-13 19:35:35</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>6</position><sys_created_by>HabeebSolalu</sys_created_by><sys_created_on>2026-04-13 19:35:35</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>4bfd99ec93104f10d5303f6efaba10f6</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form><sys_ui_section caption="Permission" display_value="Permission" name="sys_flow_cat_variable" sys_domain="global" view="Default view">4bfd99ec93104f10d5303f6efaba10e4</sys_ui_section><sys_updated_by>HabeebSolalu</sys_updated_by><sys_updated_on>2026-04-13 19:35:35</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>7</position><sys_created_by>HabeebSolalu</sys_created_by><sys_created_on>2026-04-13 19:35:35</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>17fdd9ec93104f10d5303f6efaba1041</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="sys_flow_cat_variable" name="sys_flow_cat_variable" sys_domain="global" view="Default view">0bfd99ec93104f10d5303f6efaba109d</sys_ui_form><sys_ui_section caption="Availability" display_value="Availability" name="sys_flow_cat_variable" sys_domain="global" view="Default view">5ffdd9ec93104f10d5303f6efaba1031</sys_ui_section><sys_updated_by>HabeebSolalu</sys_updated_by><sys_updated_on>2026-04-13 19:35:35</sys_updated_on></sys_ui_form_section><sys_ui_form action="INSERT_OR_UPDATE"><name>sys_flow_cat_variable</name><roles/><sys_class_name>sys_ui_form</sys_class_name><sys_created_by>HabeebSolalu</sys_created_by><sys_created_on>2026-04-13 19:35:35</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>0bfd99ec93104f10d5303f6efaba109d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>sys_flow_cat_variable</sys_name><sys_overrides/><sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package><sys_policy/><sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope><sys_update_name>sys_ui_form_sections_0bfd99ec93104f10d5303f6efaba109d</sys_update_name><sys_updated_by>HabeebSolalu</sys_updated_by><sys_updated_on>2026-04-13 19:35:35</sys_updated_on><sys_user/><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_form></sys_ui_form_sections></record_update>]]></payload>
+        <payload_hash>1696469055</payload_hash>
+        <record_name>Flow catalog variable</record_name>
+        <reverted_from/>
+        <source>a33625da9380c310d5303f6efaba10cc</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-13 19:35:36</sys_created_on>
+        <sys_id>1ffdd9ec93104f10d5303f6efaba10d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d88579e490000001</sys_recorded_at>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-13 19:35:36</sys_updated_on>
+        <type>Form Sections</type>
+        <update_guid>1ffdd9ec39104f104a7864b4e137bcd7</update_guid>
+        <update_guid_history>1ffdd9ec39104f104a7864b4e137bcd7:1696469055,c3fd99ec81104f10d44fef7d463a6fa4:-1594951382</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-18 21:10:52</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_form">sys_ui_form</sys_db_object>
+        <sys_id>273265d3338a4902893737deae4050e4</sys_id>
+        <sys_metadata>0bfd99ec93104f10d5303f6efaba109d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>sys_flow_cat_variable</sys_name>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_parent display_value="Sys Flow Cat Variable">a7a1b602183a32108bb255f46a373a07</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_scope_delete display_value="">271371ac8e0c4db4856dfd895c2f7604</sys_scope_delete>
+        <sys_update_name>sys_ui_form_sections_0bfd99ec93104f10d5303f6efaba109d</sys_update_name>
+        <sys_update_version display_value="sys_ui_form_sections_0bfd99ec93104f10d5303f6efaba109d">1ffdd9ec93104f10d5303f6efaba10d8</sys_update_version>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-18 21:10:52</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name/>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    // Clean up extra spaces first
+    var cleanValue = newValue.trim();
+    var formattedName = '';
+
+    // --- CHOOSE YOUR STYLE BY UNCOMMENTING ONE LINE BELOW ---
+
+    // STYLE 1: Title Case (e.g. "James Bond") - Best for Names
+    formattedName = cleanValue.toLowerCase().split(' ').map(function(word) {
+        return word.charAt(0).toUpperCase() + word.slice(1);
+    }).join(' ');
+
+    /*
+    // STYLE 2: ALL UPPERCASE (e.g. "James Bond")
+    formattedName = cleanValue.toUpperCase();
+    */
+
+    /*
+    // STYLE 3: PascalCase (e.g. "JohnDoe") - No spaces
+    formattedName = cleanValue.toLowerCase().replace(/(?:^|\s)\w/g, function(match) {
+        return match.trim().toUpperCase();
+    });
+    */
+
+    // Only update if the value actually changed to avoid infinite loops
+    if (newValue !== formattedName) {
+        g_form.setValue('customer', formattedName);
+
+        // Optional: Let the user know we fixed the formatting
+        g_form.showFieldMsg('customer', 'Name auto-formatted to: ' + formattedName, 'info');
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-20 19:11:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>947755b2935c8f50d5303f6efaba10cf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_update_name>sys_script_client_947755b2935c8f50d5303f6efaba10cf</sys_update_name>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-20 19:11:04</sys_updated_on>
+        <table/>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</application>
+        <file_path/>
+        <instance_id>4e8772cb93d82e10d9f6ddd548373c91</instance_id>
+        <instance_name>dev303711</instance_name>
+        <name>sys_script_client_947755b2935c8f50d5303f6efaba10cf</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field/&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name/&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    // Clean up extra spaces first
+    var cleanValue = newValue.trim();
+    var formattedName = '';
+
+    // --- CHOOSE YOUR STYLE BY UNCOMMENTING ONE LINE BELOW ---
+
+    // STYLE 1: Title Case (e.g. "James Bond") - Best for Names
+    formattedName = cleanValue.toLowerCase().split(' ').map(function(word) {
+        return word.charAt(0).toUpperCase() + word.slice(1);
+    }).join(' ');
+
+    /*
+    // STYLE 2: ALL UPPERCASE (e.g. "James Bond")
+    formattedName = cleanValue.toUpperCase();
+    */
+
+    /*
+    // STYLE 3: PascalCase (e.g. "JohnDoe") - No spaces
+    formattedName = cleanValue.toLowerCase().replace(/(?:^|\s)\w/g, function(match) {
+        return match.trim().toUpperCase();
+    });
+    */
+
+    // Only update if the value actually changed to avoid infinite loops
+    if (newValue !== formattedName) {
+        g_form.setValue('customer', formattedName);
+
+        // Optional: Let the user know we fixed the formatting
+        g_form.showFieldMsg('customer', 'Name auto-formatted to: ' + formattedName, 'info');
+    }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;HabeebSolalu&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-04-20 19:11:04&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;947755b2935c8f50d5303f6efaba10cf&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1"&gt;273625da9380c310d5303f6efaba10c5&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Auto ServiceHub 2.1"&gt;273625da9380c310d5303f6efaba10c5&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_947755b2935c8f50d5303f6efaba10cf&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;HabeebSolalu&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-04-20 19:11:04&lt;/sys_updated_on&gt;&lt;table/&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1545253062</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>a33625da9380c310d5303f6efaba10cc</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-20 19:11:04</sys_created_on>
+        <sys_id>d48b5dba935c8f50d5303f6efaba100c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19dac4dac8a0000001</sys_recorded_at>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-20 19:11:04</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>948b5dba805c8f5085bce47dd00edb0b</update_guid>
+        <update_guid_history>948b5dba805c8f5085bce47dd00edb0b:-1545253062</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>HabeebSolalu</sys_created_by>
+        <sys_created_on>2026-04-22 10:18:20</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>15e1c5c019b040359994d5b4c21689c9</sys_id>
+        <sys_metadata>947755b2935c8f50d5303f6efaba10cf</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Auto ServiceHub 2.1" source="x_1974733_auto_s_1">273625da9380c310d5303f6efaba10c5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Auto ServiceHub 2.1">273625da9380c310d5303f6efaba10c5</sys_scope>
+        <sys_scope_delete display_value="">271371ac8e0c4db4856dfd895c2f7604</sys_scope_delete>
+        <sys_update_name>sys_script_client_947755b2935c8f50d5303f6efaba10cf</sys_update_name>
+        <sys_update_version display_value="sys_script_client_947755b2935c8f50d5303f6efaba10cf">d48b5dba935c8f50d5303f6efaba100c</sys_update_version>
+        <sys_updated_by>HabeebSolalu</sys_updated_by>
+        <sys_updated_on>2026-04-22 10:18:20</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
